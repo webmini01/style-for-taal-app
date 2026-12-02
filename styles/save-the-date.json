@@ -1,0 +1,30 @@
+{
+  "id": "save-the-date",
+  "name": "Save the Date",
+  "category": "wedding",
+  "note": "Ivory card · big and small words",
+  "sample": "सात फेरे सात वचन हमेशा के लिए",
+  "poster": true,
+  "fonts": {
+    "latn": {
+      "normal": { "family": "Instrument Serif", "weight": 400 },
+      "hero": { "family": "Bodoni Moda", "weight": 700 }
+    },
+    "deva": {
+      "normal": { "family": "Tiro Devanagari Hindi", "weight": 400 },
+      "hero": { "family": "Rozha One", "weight": 400 }
+    }
+  },
+  "palettes": [
+    { "bg": "#F8F1E6", "bg2": "#FFFCF6", "text": "#3B1F1A", "dim": "#3B1F1A", "hero": "#8E1B3A", "heroNumber": "#8E1B3A" }
+  ],
+  "variants": [
+    { "name": "Blush", "pal": { "bg": "#F6DADF", "bg2": "#FFF1F3", "text": "#3A1420", "dim": "#3A1420", "hero": "#A3164A", "heroNumber": "#A3164A" } },
+    { "name": "Sage", "pal": { "bg": "#DCE6D5", "bg2": "#F1F6EC", "text": "#1F2E22", "dim": "#1F2E22", "hero": "#2F5233", "heroNumber": "#2F5233" } },
+    { "name": "Royal", "pal": { "bg": "#1B1030", "bg2": "#2A1A47", "text": "#F6E7C8", "dim": "#F6E7C8", "hero": "#E8C26A", "heroNumber": "#E8C26A" } }
+  ],
+  "anims": { "normal": "rise", "hero": "bloom", "number": "counter" },
+  "fx": { "grain": 0, "vignette": 0, "letterbox": 0, "leak": 0, "glow": 0 },
+  "follow": "lift",
+  "maxWordsPerScene": 6
+}

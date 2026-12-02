@@ -1,0 +1,30 @@
+{
+  "id": "brand-poster",
+  "name": "Brand Poster",
+  "category": "business",
+  "note": "Clean white · bold blue word · poster lines",
+  "sample": "आज से नया ऑफ़र सिर्फ़ आपके लिए",
+  "poster": true,
+  "fonts": {
+    "latn": {
+      "normal": { "family": "Space Grotesk", "weight": 500 },
+      "hero": { "family": "Archivo Black", "weight": 400, "upper": true }
+    },
+    "deva": {
+      "normal": { "family": "Mukta", "weight": 500 },
+      "hero": { "family": "Khand", "weight": 700 }
+    }
+  },
+  "palettes": [
+    { "bg": "#F4F4F1", "bg2": "#FFFFFF", "text": "#111111", "dim": "#111111", "hero": "#2F49FF", "heroNumber": "#2F49FF" }
+  ],
+  "variants": [
+    { "name": "Black", "pal": { "bg": "#0F0F0F", "bg2": "#1A1A1A", "text": "#F5F5F5", "dim": "#F5F5F5", "hero": "#C6FF3D", "heroNumber": "#C6FF3D" } },
+    { "name": "Yellow", "pal": { "bg": "#FFD60A", "bg2": "#FFE45C", "text": "#111111", "dim": "#111111", "hero": "#D00000", "heroNumber": "#D00000" } },
+    { "name": "Mint", "pal": { "bg": "#CFF3E2", "bg2": "#EAFBF3", "text": "#0E2A1F", "dim": "#0E2A1F", "hero": "#0B6E4F", "heroNumber": "#0B6E4F" } }
+  ],
+  "anims": { "normal": "rise", "hero": "stamp", "number": "counter" },
+  "fx": { "grain": 0, "vignette": 0, "letterbox": 0, "leak": 0, "glow": 0 },
+  "follow": "lift",
+  "maxWordsPerScene": 6
+}

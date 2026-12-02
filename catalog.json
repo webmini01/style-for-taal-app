@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-11-20",
+  "updated": "2026-12-02",
   "categories": [
     {
       "id": "love",
@@ -84,6 +84,15 @@
       "file": "styles/baraat.json",
       "thumb": "thumbs/baraat.jpg",
       "rev": "647613cc8d"
+    },
+    {
+      "id": "brand-poster",
+      "name": "Brand Poster",
+      "category": "business",
+      "note": "Clean white · bold blue word · poster lines",
+      "file": "styles/brand-poster.json",
+      "thumb": "thumbs/brand-poster.jpg",
+      "rev": "65436a22df"
     },
     {
       "id": "cake-candy",
@@ -336,6 +345,15 @@
       "file": "styles/sardi-ki-raat.json",
       "thumb": "thumbs/sardi-ki-raat.jpg",
       "rev": "10aa2e986a"
+    },
+    {
+      "id": "save-the-date",
+      "name": "Save the Date",
+      "category": "wedding",
+      "note": "Ivory card · big and small words",
+      "file": "styles/save-the-date.json",
+      "thumb": "thumbs/save-the-date.jpg",
+      "rev": "7c2ff40ef1"
     },
     {
       "id": "shaadi-mubarak",
