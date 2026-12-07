@@ -1,0 +1,98 @@
+{
+  "id": "palash",
+  "name": "Palash",
+  "category": "festival",
+  "note": "Flame-of-the-forest branch on top · Holi and spring",
+  "sample": "Holi Hai",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF6E8",
+      "bg2": "#FFE7C9",
+      "text": "#3A1A0A",
+      "dim": "#8A5A3A",
+      "hero": "#E8471C",
+      "heroNumber": "#E8471C"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "palash",
+      "leaf": "#4E7A2E",
+      "stem": "#2E1F18"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#1E1210",
+        "bg2": "#3A1F18",
+        "text": "#FFEFE3",
+        "dim": "#D9B8A8",
+        "hero": "#FF8A3C",
+        "heroNumber": "#FF8A3C"
+      }
+    },
+    {
+      "name": "Peela",
+      "pal": {
+        "bg": "#FFE9A8",
+        "bg2": "#FFD66B",
+        "text": "#3A2200",
+        "dim": "#7A5A20",
+        "hero": "#C0392B",
+        "heroNumber": "#C0392B",
+        "flower": "#E8380F",
+        "flower2": "#FF7A1A"
+      }
+    },
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#123A26",
+        "bg2": "#1D5A3A",
+        "text": "#F4FBEF",
+        "dim": "#B5CFB8",
+        "hero": "#FFB347",
+        "heroNumber": "#FFB347"
+      }
+    }
+  ]
+}

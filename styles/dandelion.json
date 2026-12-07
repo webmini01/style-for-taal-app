@@ -1,0 +1,96 @@
+{
+  "id": "dandelion",
+  "name": "Dandelion",
+  "category": "sad",
+  "note": "Dandelion clocks, seeds flying away · for missing someone",
+  "sample": "Udd Gaye",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Eczar",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#2E3A46",
+      "bg2": "#4A5A6A",
+      "text": "#F2F5F8",
+      "dim": "#B5C2CE",
+      "hero": "#CFE0EE",
+      "heroNumber": "#CFE0EE"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "fade",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "dandelion",
+      "leaf": "#5E8A4A",
+      "stem": "#7A9A5A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#121826",
+        "bg2": "#1E2A40",
+        "text": "#EEF2FA",
+        "dim": "#A2AEC6",
+        "hero": "#BFD4FF",
+        "heroNumber": "#BFD4FF"
+      }
+    },
+    {
+      "name": "Baingani",
+      "pal": {
+        "bg": "#2A1E38",
+        "bg2": "#433058",
+        "text": "#F6F0FC",
+        "dim": "#C2B2D6",
+        "hero": "#E6D2FF",
+        "heroNumber": "#E6D2FF"
+      }
+    },
+    {
+      "name": "Samandar",
+      "pal": {
+        "bg": "#0F3440",
+        "bg2": "#1B5060",
+        "text": "#EFFAFC",
+        "dim": "#A6CBD3",
+        "hero": "#BFF0F5",
+        "heroNumber": "#BFF0F5"
+      }
+    }
+  ]
+}

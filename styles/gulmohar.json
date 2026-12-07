@@ -1,0 +1,98 @@
+{
+  "id": "gulmohar",
+  "name": "Gulmohar",
+  "category": "love",
+  "note": "Gulmohar branch and feathery leaves · warm summer love",
+  "sample": "Pehla Pyaar",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Amita",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF4EC",
+      "bg2": "#FCE1D4",
+      "text": "#3B1218",
+      "dim": "#94606A",
+      "hero": "#D62828",
+      "heroNumber": "#D62828"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "gulmohar",
+      "leaf": "#4C9A3A",
+      "stem": "#4A3A2A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#1A0B12",
+        "bg2": "#33121F",
+        "text": "#FFF0F2",
+        "dim": "#D2A4B0",
+        "hero": "#FF6B6B",
+        "heroNumber": "#FF6B6B"
+      }
+    },
+    {
+      "name": "Aasmani",
+      "pal": {
+        "bg": "#E6F3FF",
+        "bg2": "#CBE4FA",
+        "text": "#1E2E45",
+        "dim": "#6A7D96",
+        "hero": "#D62828",
+        "heroNumber": "#D62828"
+      }
+    },
+    {
+      "name": "Peela Gulmohar",
+      "pal": {
+        "bg": "#22180A",
+        "bg2": "#3D2B10",
+        "text": "#FFF5E0",
+        "dim": "#D9C29A",
+        "hero": "#FFC93C",
+        "heroNumber": "#FFC93C",
+        "flower": "#FFB000",
+        "flower2": "#FFF1C1"
+      }
+    }
+  ]
+}

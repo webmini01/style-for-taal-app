@@ -73,6 +73,24 @@
       "rev": "bec68b3766"
     },
     {
+      "id": "amaltas",
+      "name": "Amaltas",
+      "category": "motivation",
+      "note": "Golden chains hanging on top · bright like the sun",
+      "file": "styles/amaltas.json",
+      "thumb": "thumbs/amaltas.jpg",
+      "rev": "b7d0d36f5a"
+    },
+    {
+      "id": "aparajita",
+      "name": "Aparajita",
+      "category": "festival",
+      "note": "Blue butterfly-pea vine · Krishna and Janmashtami",
+      "file": "styles/aparajita.json",
+      "thumb": "thumbs/aparajita.jpg",
+      "rev": "87e71580af"
+    },
+    {
       "id": "baarish-yaad",
       "name": "Baarish ki Yaad",
       "category": "sad",
@@ -98,6 +116,15 @@
       "file": "styles/basant.json",
       "thumb": "thumbs/basant.jpg",
       "rev": "93ae82da09"
+    },
+    {
+      "id": "bougainvillea",
+      "name": "Bougainvillea",
+      "category": "birthday",
+      "note": "Bright paper flowers on top · party colours",
+      "file": "styles/bougainvillea.json",
+      "thumb": "thumbs/bougainvillea.jpg",
+      "rev": "3447e0fd81"
     },
     {
       "id": "brand-poster",
@@ -152,6 +179,24 @@
       "file": "styles/corporate-blue.json",
       "thumb": "thumbs/corporate-blue.jpg",
       "rev": "cea17c4468"
+    },
+    {
+      "id": "daisy",
+      "name": "Daisy",
+      "category": "simple",
+      "note": "White daisies in the corners · fresh and simple",
+      "file": "styles/daisy.json",
+      "thumb": "thumbs/daisy.jpg",
+      "rev": "2447be79b1"
+    },
+    {
+      "id": "dandelion",
+      "name": "Dandelion",
+      "category": "sad",
+      "note": "Dandelion clocks, seeds flying away · for missing someone",
+      "file": "styles/dandelion.json",
+      "thumb": "thumbs/dandelion.jpg",
+      "rev": "8eb239c850"
     },
     {
       "id": "dil-hi-dil",
@@ -262,6 +307,15 @@
       "rev": "9059d07cb0"
     },
     {
+      "id": "gulmohar",
+      "name": "Gulmohar",
+      "category": "love",
+      "note": "Gulmohar branch and feathery leaves · warm summer love",
+      "file": "styles/gulmohar.json",
+      "thumb": "thumbs/gulmohar.jpg",
+      "rev": "d8295a62b9"
+    },
+    {
       "id": "halka-rang",
       "name": "Halka Rang",
       "category": "simple",
@@ -278,6 +332,15 @@
       "file": "styles/hari-bel.json",
       "thumb": "thumbs/hari-bel.jpg",
       "rev": "fd22bae217"
+    },
+    {
+      "id": "harsingar",
+      "name": "Harsingar",
+      "category": "sad",
+      "note": "Night jasmine falling from the branch · quiet and sad",
+      "file": "styles/harsingar.json",
+      "thumb": "thumbs/harsingar.jpg",
+      "rev": "d5e1938656"
     },
     {
       "id": "holi-rang",
@@ -325,6 +388,15 @@
       "rev": "ed5c08c509"
     },
     {
+      "id": "kamal",
+      "name": "Kamal",
+      "category": "bhakti",
+      "note": "Lotus and lily pads in two corners · pure and calm",
+      "file": "styles/kamal.json",
+      "thumb": "thumbs/kamal.jpg",
+      "rev": "c6af95849a"
+    },
+    {
       "id": "kandeel",
       "name": "Kandeel",
       "category": "love",
@@ -332,6 +404,24 @@
       "file": "styles/kandeel.json",
       "thumb": "thumbs/kandeel.jpg",
       "rev": "8a284eef5b"
+    },
+    {
+      "id": "lavender",
+      "name": "Lavender",
+      "category": "shayari",
+      "note": "Lavender bunch in the corners · soft and quiet",
+      "file": "styles/lavender.json",
+      "thumb": "thumbs/lavender.jpg",
+      "rev": "e00a1d99ab"
+    },
+    {
+      "id": "madhumalti",
+      "name": "Madhumalti",
+      "category": "shayari",
+      "note": "Hanging pink and white clusters · old courtyard",
+      "file": "styles/madhumalti.json",
+      "thumb": "thumbs/madhumalti.jpg",
+      "rev": "94dbcac445"
     },
     {
       "id": "mogra",
@@ -379,6 +469,15 @@
       "rev": "55a8d01d9b"
     },
     {
+      "id": "orchid",
+      "name": "Orchid",
+      "category": "business",
+      "note": "Orchid stems in two corners · salon, boutique, premium",
+      "file": "styles/orchid.json",
+      "thumb": "thumbs/orchid.jpg",
+      "rev": "f882d8d021"
+    },
+    {
       "id": "pahad",
       "name": "Pahad",
       "category": "motivation",
@@ -386,6 +485,15 @@
       "file": "styles/pahad.json",
       "thumb": "thumbs/pahad.jpg",
       "rev": "7997c1c285"
+    },
+    {
+      "id": "palash",
+      "name": "Palash",
+      "category": "festival",
+      "note": "Flame-of-the-forest branch on top · Holi and spring",
+      "file": "styles/palash.json",
+      "thumb": "thumbs/palash.jpg",
+      "rev": "4b6c3a9d33"
     },
     {
       "id": "pastel-party",
@@ -415,6 +523,15 @@
       "rev": "7b41c0313c"
     },
     {
+      "id": "rajnigandha",
+      "name": "Rajnigandha",
+      "category": "shayari",
+      "note": "Tuberose stems in the corners · night and fragrance",
+      "file": "styles/rajnigandha.json",
+      "thumb": "thumbs/rajnigandha.jpg",
+      "rev": "c6d6b62bfa"
+    },
+    {
       "id": "retro-janamdin",
       "name": "Retro Janamdin",
       "category": "birthday",
@@ -440,6 +557,15 @@
       "file": "styles/saath-phere.json",
       "thumb": "thumbs/saath-phere.jpg",
       "rev": "44523a1bfe"
+    },
+    {
+      "id": "sadabahar",
+      "name": "Sadabahar",
+      "category": "simple",
+      "note": "Pink periwinkles in two corners · always smiling",
+      "file": "styles/sadabahar.json",
+      "thumb": "thumbs/sadabahar.jpg",
+      "rev": "f2366007a4"
     },
     {
       "id": "sardi-ki-raat",
@@ -548,6 +674,15 @@
       "file": "styles/toota-dil.json",
       "thumb": "thumbs/toota-dil.jpg",
       "rev": "3db0783bb5"
+    },
+    {
+      "id": "tulip",
+      "name": "Tulip",
+      "category": "business",
+      "note": "Tulips growing from the bottom corners · clean and modern",
+      "file": "styles/tulip.json",
+      "thumb": "thumbs/tulip.jpg",
+      "rev": "01df6249ba"
     },
     {
       "id": "tulsi",

@@ -1,0 +1,99 @@
+{
+  "id": "aparajita",
+  "name": "Aparajita",
+  "category": "festival",
+  "note": "Blue butterfly-pea vine · Krishna and Janmashtami",
+  "sample": "Jai Shri Krishna",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFFBF0",
+      "bg2": "#F6EED8",
+      "text": "#1A2A5A",
+      "dim": "#6A7290",
+      "hero": "#2D5BD8",
+      "heroNumber": "#2D5BD8"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "aparajita",
+      "leaf": "#4E8A3A",
+      "stem": "#4E7A3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#0B1230",
+        "bg2": "#16224F",
+        "text": "#FFFFFF",
+        "dim": "#A9B4D6",
+        "hero": "#8FB3FF",
+        "heroNumber": "#8FB3FF",
+        "flower": "#5B8CFF"
+      }
+    },
+    {
+      "name": "Peela",
+      "pal": {
+        "bg": "#FFE9A8",
+        "bg2": "#FFD66B",
+        "text": "#1A2A5A",
+        "dim": "#6A6A50",
+        "hero": "#1E40AF",
+        "heroNumber": "#1E40AF"
+      }
+    },
+    {
+      "name": "Safed Aparajita",
+      "pal": {
+        "bg": "#2B1E4A",
+        "bg2": "#3F2D6A",
+        "text": "#FFFFFF",
+        "dim": "#C2B6DE",
+        "hero": "#E9DDFF",
+        "heroNumber": "#E9DDFF",
+        "flower": "#FFFFFF",
+        "flower2": "#B39DDB"
+      }
+    }
+  ]
+}

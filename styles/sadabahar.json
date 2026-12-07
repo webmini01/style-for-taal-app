@@ -1,0 +1,99 @@
+{
+  "id": "sadabahar",
+  "name": "Sadabahar",
+  "category": "simple",
+  "note": "Pink periwinkles in two corners · always smiling",
+  "sample": "Muskurao",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFFFFF",
+      "bg2": "#FDF0F4",
+      "text": "#2A1A22",
+      "dim": "#8A707C",
+      "hero": "#C2185B",
+      "heroNumber": "#C2185B"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "sadabahar",
+      "place": "diagonal",
+      "leaf": "#2E7A3A",
+      "stem": "#4E6A3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#173A2A",
+        "bg2": "#235440",
+        "text": "#F2FAF4",
+        "dim": "#A9C6B6",
+        "hero": "#FF9EC2",
+        "heroNumber": "#FF9EC2"
+      }
+    },
+    {
+      "name": "Safed Sadabahar",
+      "pal": {
+        "bg": "#F6E6EE",
+        "bg2": "#EFD3E1",
+        "text": "#3A1A28",
+        "dim": "#94707C",
+        "hero": "#8E244D",
+        "heroNumber": "#8E244D",
+        "flower": "#FFFFFF",
+        "flower2": "#D81B60"
+      }
+    },
+    {
+      "name": "Aasmani",
+      "pal": {
+        "bg": "#E6F2FB",
+        "bg2": "#CFE5F6",
+        "text": "#1A2C40",
+        "dim": "#6A7D96",
+        "hero": "#C2185B",
+        "heroNumber": "#C2185B"
+      }
+    }
+  ]
+}

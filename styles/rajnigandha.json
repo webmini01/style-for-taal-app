@@ -1,0 +1,96 @@
+{
+  "id": "rajnigandha",
+  "name": "Rajnigandha",
+  "category": "shayari",
+  "note": "Tuberose stems in the corners · night and fragrance",
+  "sample": "Raat Ki Rani",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Amita",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#0F2A22",
+      "bg2": "#1B4436",
+      "text": "#F1F8EE",
+      "dim": "#A9C4B4",
+      "hero": "#FFE7A8",
+      "heroNumber": "#FFE7A8"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "rajnigandha",
+      "leaf": "#4E8A3A",
+      "stem": "#5E8A3E"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Neela Raat",
+      "pal": {
+        "bg": "#0E1830",
+        "bg2": "#1A2A50",
+        "text": "#F1F5FF",
+        "dim": "#A9B8D6",
+        "hero": "#FFE7A8",
+        "heroNumber": "#FFE7A8"
+      }
+    },
+    {
+      "name": "Kaala",
+      "pal": {
+        "bg": "#121212",
+        "bg2": "#262626",
+        "text": "#F5F5F5",
+        "dim": "#ABABAB",
+        "hero": "#F5E6C0",
+        "heroNumber": "#F5E6C0"
+      }
+    },
+    {
+      "name": "Maroon",
+      "pal": {
+        "bg": "#3A0F18",
+        "bg2": "#5A1A28",
+        "text": "#FFF1EE",
+        "dim": "#D4A8A8",
+        "hero": "#FFD9A0",
+        "heroNumber": "#FFD9A0"
+      }
+    }
+  ]
+}

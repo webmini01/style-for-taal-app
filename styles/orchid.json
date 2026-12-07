@@ -1,0 +1,101 @@
+{
+  "id": "orchid",
+  "name": "Orchid",
+  "category": "business",
+  "note": "Orchid stems in two corners · salon, boutique, premium",
+  "sample": "Grand Opening",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#F7F3FA",
+      "bg2": "#EDE3F4",
+      "text": "#2B1A38",
+      "dim": "#7E6A8C",
+      "hero": "#6A1B9A",
+      "heroNumber": "#6A1B9A"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "fade",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "orchid",
+      "place": "diagonal",
+      "leaf": "#3E7A3A",
+      "stem": "#4E6A3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Kaala",
+      "pal": {
+        "bg": "#121014",
+        "bg2": "#241C2A",
+        "text": "#F5EEFA",
+        "dim": "#B8A8C6",
+        "hero": "#D9A8F0",
+        "heroNumber": "#D9A8F0"
+      }
+    },
+    {
+      "name": "Safed Orchid",
+      "pal": {
+        "bg": "#EEF3F6",
+        "bg2": "#DCE6EC",
+        "text": "#1E2A33",
+        "dim": "#6A7A86",
+        "hero": "#8E244D",
+        "heroNumber": "#8E244D",
+        "flower": "#FFFFFF",
+        "flower2": "#C2185B"
+      }
+    },
+    {
+      "name": "Gulabi Orchid",
+      "pal": {
+        "bg": "#FFF3F7",
+        "bg2": "#FBE0EA",
+        "text": "#3A1A28",
+        "dim": "#94707C",
+        "hero": "#C2185B",
+        "heroNumber": "#C2185B",
+        "flower": "#F48FB1",
+        "flower2": "#AD1457"
+      }
+    }
+  ]
+}

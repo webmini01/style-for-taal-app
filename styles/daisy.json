@@ -1,0 +1,96 @@
+{
+  "id": "daisy",
+  "name": "Daisy",
+  "category": "simple",
+  "note": "White daisies in the corners · fresh and simple",
+  "sample": "Aaj Ka Din",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Palanquin Dark",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#E8F4EA",
+      "bg2": "#D2EAD6",
+      "text": "#1F3A26",
+      "dim": "#6A8A70",
+      "hero": "#3E7A3A",
+      "heroNumber": "#3E7A3A"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "daisy",
+      "leaf": "#5E9A4A",
+      "stem": "#4E7A3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Peela",
+      "pal": {
+        "bg": "#FFF6D6",
+        "bg2": "#FBE9A6",
+        "text": "#3A2E0A",
+        "dim": "#8A7A40",
+        "hero": "#B07A00",
+        "heroNumber": "#B07A00"
+      }
+    },
+    {
+      "name": "Neela",
+      "pal": {
+        "bg": "#1E3A5F",
+        "bg2": "#2C5282",
+        "text": "#FFFFFF",
+        "dim": "#B8C8E0",
+        "hero": "#FFD86B",
+        "heroNumber": "#FFD86B"
+      }
+    },
+    {
+      "name": "Gulabi",
+      "pal": {
+        "bg": "#FBE4EC",
+        "bg2": "#F6CCDA",
+        "text": "#3A1A26",
+        "dim": "#94707C",
+        "hero": "#C2185B",
+        "heroNumber": "#C2185B"
+      }
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "id": "harsingar",
+  "name": "Harsingar",
+  "category": "sad",
+  "note": "Night jasmine falling from the branch · quiet and sad",
+  "sample": "Yaadein",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#1C2230",
+      "bg2": "#2C3548",
+      "text": "#EEF1F8",
+      "dim": "#A9B3C6",
+      "hero": "#FFB070",
+      "heroNumber": "#FFB070"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "fade",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "harsingar",
+      "leaf": "#4E7A3A",
+      "stem": "#5A4632"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Neela",
+      "pal": {
+        "bg": "#14233D",
+        "bg2": "#21385E",
+        "text": "#EEF3FF",
+        "dim": "#A9B8D6",
+        "hero": "#FFC48A",
+        "heroNumber": "#FFC48A"
+      }
+    },
+    {
+      "name": "Bhura",
+      "pal": {
+        "bg": "#2A1F1A",
+        "bg2": "#3D2E25",
+        "text": "#FBF1E8",
+        "dim": "#C9B4A4",
+        "hero": "#FFB070",
+        "heroNumber": "#FFB070"
+      }
+    },
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#13261E",
+        "bg2": "#1F3A2E",
+        "text": "#EEF8F2",
+        "dim": "#A9C6B6",
+        "hero": "#FFC48A",
+        "heroNumber": "#FFC48A"
+      }
+    }
+  ]
+}

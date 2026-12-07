@@ -1,0 +1,96 @@
+{
+  "id": "madhumalti",
+  "name": "Madhumalti",
+  "category": "shayari",
+  "note": "Hanging pink and white clusters · old courtyard",
+  "sample": "Purana Aangan",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Kalam",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF5F7",
+      "bg2": "#FBE2E8",
+      "text": "#3A1A24",
+      "dim": "#94707C",
+      "hero": "#C2185B",
+      "heroNumber": "#C2185B"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "write",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "madhumalti",
+      "leaf": "#4C8A3A",
+      "stem": "#5A4632"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#24121C",
+        "bg2": "#3A1E2E",
+        "text": "#FFEFF4",
+        "dim": "#D2A9BB",
+        "hero": "#FF8FB8",
+        "heroNumber": "#FF8FB8"
+      }
+    },
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#EAF3E6",
+        "bg2": "#D6E8CF",
+        "text": "#1F3320",
+        "dim": "#6F8A6A",
+        "hero": "#C2185B",
+        "heroNumber": "#C2185B"
+      }
+    },
+    {
+      "name": "Peela",
+      "pal": {
+        "bg": "#FFF6DA",
+        "bg2": "#FBE7A8",
+        "text": "#3A2A10",
+        "dim": "#8A7440",
+        "hero": "#B3265A",
+        "heroNumber": "#B3265A"
+      }
+    }
+  ]
+}

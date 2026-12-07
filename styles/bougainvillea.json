@@ -1,0 +1,100 @@
+{
+  "id": "bougainvillea",
+  "name": "Bougainvillea",
+  "category": "birthday",
+  "note": "Bright paper flowers on top · party colours",
+  "sample": "Happy Birthday",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF8EC",
+      "bg2": "#FFEBD0",
+      "text": "#3A1430",
+      "dim": "#8A6A7A",
+      "hero": "#D81B8C",
+      "heroNumber": "#D81B8C"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "bougainvillea",
+      "leaf": "#3E7A3A",
+      "stem": "#5A3A2A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Naarangi",
+      "pal": {
+        "bg": "#FFF3E6",
+        "bg2": "#FFE0C2",
+        "text": "#3A1A0A",
+        "dim": "#8A6A50",
+        "hero": "#E8590C",
+        "heroNumber": "#E8590C",
+        "flower": "#FF7A1A",
+        "flower2": "#FFF3E0"
+      }
+    },
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#1E1024",
+        "bg2": "#331A3D",
+        "text": "#FFF0FA",
+        "dim": "#D2A9C6",
+        "hero": "#FF5CC8",
+        "heroNumber": "#FF5CC8"
+      }
+    },
+    {
+      "name": "Halka Gulabi",
+      "pal": {
+        "bg": "#F3F7FA",
+        "bg2": "#E1EAF0",
+        "text": "#26323A",
+        "dim": "#6E7A84",
+        "hero": "#AD1457",
+        "heroNumber": "#AD1457",
+        "flower": "#F48FB1",
+        "flower2": "#FFF3E0"
+      }
+    }
+  ]
+}

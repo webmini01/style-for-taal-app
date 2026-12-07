@@ -1,0 +1,100 @@
+{
+  "id": "lavender",
+  "name": "Lavender",
+  "category": "shayari",
+  "note": "Lavender bunch in the corners · soft and quiet",
+  "sample": "Khwaab",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Eczar",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#F6F1FB",
+      "bg2": "#E9DFF6",
+      "text": "#2E2240",
+      "dim": "#7E6F96",
+      "hero": "#6A4BA8",
+      "heroNumber": "#6A4BA8"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "fade",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "lavender",
+      "leaf": "#8AA67E",
+      "stem": "#6E8A5E"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#1A1428",
+        "bg2": "#2B2142",
+        "text": "#F1ECFA",
+        "dim": "#B4A8CC",
+        "hero": "#C9B2FF",
+        "heroNumber": "#C9B2FF",
+        "flower": "#A98BE0",
+        "flower2": "#D2C2F5"
+      }
+    },
+    {
+      "name": "Safed",
+      "pal": {
+        "bg": "#FFFFFF",
+        "bg2": "#F2F0F5",
+        "text": "#2B2B2B",
+        "dim": "#8A8590",
+        "hero": "#6A4BA8",
+        "heroNumber": "#6A4BA8"
+      }
+    },
+    {
+      "name": "Gulabi Lavender",
+      "pal": {
+        "bg": "#FDEFF4",
+        "bg2": "#F7DDE7",
+        "text": "#3A1F2E",
+        "dim": "#9A7484",
+        "hero": "#B0306A",
+        "heroNumber": "#B0306A",
+        "flower": "#D77FB0",
+        "flower2": "#F2B8D4"
+      }
+    }
+  ]
+}

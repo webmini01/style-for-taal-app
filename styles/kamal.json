@@ -1,0 +1,100 @@
+{
+  "id": "kamal",
+  "name": "Kamal",
+  "category": "bhakti",
+  "note": "Lotus and lily pads in two corners · pure and calm",
+  "sample": "Om Namah Shivaya",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#0E3B3F",
+      "bg2": "#15585C",
+      "text": "#F2FBF7",
+      "dim": "#A9CFC6",
+      "hero": "#FFB3C9",
+      "heroNumber": "#FFB3C9"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "kamal",
+      "place": "diagonal",
+      "leaf": "#2F7A3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Subah",
+      "pal": {
+        "bg": "#FFF7EE",
+        "bg2": "#FBE8D8",
+        "text": "#3A1F2A",
+        "dim": "#8A6A72",
+        "hero": "#C2185B",
+        "heroNumber": "#C2185B"
+      }
+    },
+    {
+      "name": "Safed Kamal",
+      "pal": {
+        "bg": "#0F1E3D",
+        "bg2": "#1B3260",
+        "text": "#F1F5FF",
+        "dim": "#A9B8D6",
+        "hero": "#FFE3EC",
+        "heroNumber": "#FFE3EC",
+        "flower": "#FFFFFF",
+        "flower2": "#F4A7BE"
+      }
+    },
+    {
+      "name": "Kesariya",
+      "pal": {
+        "bg": "#FFE3B3",
+        "bg2": "#FFCC80",
+        "text": "#4A1A05",
+        "dim": "#8A4A20",
+        "hero": "#B3261E",
+        "heroNumber": "#B3261E",
+        "flower": "#F06292",
+        "flower2": "#AD1457"
+      }
+    }
+  ]
+}

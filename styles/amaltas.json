@@ -1,0 +1,96 @@
+{
+  "id": "amaltas",
+  "name": "Amaltas",
+  "category": "motivation",
+  "note": "Golden chains hanging on top · bright like the sun",
+  "sample": "Chamko",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Palanquin Dark",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#E6F4FF",
+      "bg2": "#C8E4FA",
+      "text": "#14304A",
+      "dim": "#6A7D96",
+      "hero": "#E09F00",
+      "heroNumber": "#E09F00"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "amaltas",
+      "leaf": "#5E9A3A",
+      "stem": "#5A4632"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Neela",
+      "pal": {
+        "bg": "#0F2A4A",
+        "bg2": "#1B4070",
+        "text": "#FFFFFF",
+        "dim": "#B5C6DE",
+        "hero": "#FFD60A",
+        "heroNumber": "#FFD60A"
+      }
+    },
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#123A26",
+        "bg2": "#1E5A3A",
+        "text": "#FFFFFF",
+        "dim": "#B5CFB8",
+        "hero": "#FFD60A",
+        "heroNumber": "#FFD60A"
+      }
+    },
+    {
+      "name": "Safed",
+      "pal": {
+        "bg": "#FFFFFF",
+        "bg2": "#F6F2E6",
+        "text": "#2A2410",
+        "dim": "#8A8064",
+        "hero": "#C98A00",
+        "heroNumber": "#C98A00"
+      }
+    }
+  ]
+}
