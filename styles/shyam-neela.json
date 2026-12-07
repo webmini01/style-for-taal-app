@@ -52,10 +52,6 @@
     "particles": {
       "kind": "bokeh",
       "count": 10
-    },
-    "pattern": {
-      "kind": "dots",
-      "opacity": 0.08
     }
   },
   "follow": "tint",

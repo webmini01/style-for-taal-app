@@ -128,7 +128,7 @@
       "note": "Bubble pink · hearts round the key word",
       "file": "styles/dil-hi-dil.json",
       "thumb": "thumbs/dil-hi-dil.jpg",
-      "rev": "e22ccc2aad"
+      "rev": "b40ef5d2ec"
     },
     {
       "id": "dil-se",
@@ -155,7 +155,7 @@
       "note": "Desi shop board · rangoli · cream",
       "file": "styles/dukaan-desi.json",
       "thumb": "thumbs/dukaan-desi.jpg",
-      "rev": "89412ab0bc"
+      "rev": "35de689ec4"
     },
     {
       "id": "eid-chand",
@@ -164,7 +164,7 @@
       "note": "Ivory and teal · mandala · elegant",
       "file": "styles/eid-chand.json",
       "thumb": "thumbs/eid-chand.jpg",
-      "rev": "4ff7501f2d"
+      "rev": "e53ad5e5db"
     },
     {
       "id": "gulaal",
@@ -224,10 +224,10 @@
       "id": "kandeel",
       "name": "Kandeel",
       "category": "love",
-      "note": "Night sky · floating lanterns · handwritten",
+      "note": "Plain night blue · handwritten · light",
       "file": "styles/kandeel.json",
       "thumb": "thumbs/kandeel.jpg",
-      "rev": "af1f8176cb"
+      "rev": "b0d94ca56f"
     },
     {
       "id": "mandir-deep",
@@ -236,7 +236,7 @@
       "note": "Temple glow · mandala · golden rays",
       "file": "styles/mandir-deep.json",
       "thumb": "thumbs/mandir-deep.jpg",
-      "rev": "4ef381b2de"
+      "rev": "9e07d81a67"
     },
     {
       "id": "mohabbat",
@@ -371,7 +371,7 @@
       "note": "Peacock blue · bokeh · devotional",
       "file": "styles/shyam-neela.json",
       "thumb": "thumbs/shyam-neela.jpg",
-      "rev": "f6d8037a6e"
+      "rev": "3dd831e27a"
     },
     {
       "id": "subah-josh",

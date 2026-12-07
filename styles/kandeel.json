@@ -2,7 +2,7 @@
   "id": "kandeel",
   "name": "Kandeel",
   "category": "love",
-  "note": "Night sky · floating lanterns · handwritten",
+  "note": "Plain night blue · handwritten · light",
   "sample": "Har raat tumhari",
   "fonts": {
     "latn": {
@@ -29,7 +29,7 @@
   "palettes": [
     {
       "bg": "#050B1F",
-      "bg2": "#16285A",
+      "bg2": "#050B1F",
       "text": "#F3F1FF",
       "dim": "#AEB6D9",
       "hero": "#FFC870",
@@ -44,14 +44,10 @@
   },
   "fx": {
     "grain": 0,
-    "vignette": 0.45,
+    "vignette": 0,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0.4,
-    "particles": {
-      "kind": "lanterns",
-      "count": 10
-    }
+    "glow": 0.25
   },
   "follow": "tint",
   "camera": "slide",
@@ -60,7 +56,7 @@
       "name": "Dusk",
       "pal": {
         "bg": "#1E1030",
-        "bg2": "#4A2350",
+        "bg2": "#1E1030",
         "text": "#FFF1F7",
         "dim": "#CFA8C0",
         "hero": "#FFC870",
@@ -71,7 +67,7 @@
       "name": "Teal",
       "pal": {
         "bg": "#04201F",
-        "bg2": "#0F4A47",
+        "bg2": "#04201F",
         "text": "#ECFFFB",
         "dim": "#9CC8C2",
         "hero": "#FFD58A",
@@ -82,7 +78,7 @@
       "name": "Ember",
       "pal": {
         "bg": "#1A0B05",
-        "bg2": "#4A2008",
+        "bg2": "#1A0B05",
         "text": "#FFF3E6",
         "dim": "#D0A888",
         "hero": "#FFB46A",

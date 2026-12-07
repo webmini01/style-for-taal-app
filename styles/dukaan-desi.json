@@ -48,11 +48,7 @@
     "vignette": 0.2,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0,
-    "pattern": {
-      "kind": "rangoli",
-      "opacity": 0.08
-    }
+    "glow": 0
   },
   "follow": "lift",
   "variants": [

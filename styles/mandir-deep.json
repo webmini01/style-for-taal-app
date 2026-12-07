@@ -52,11 +52,7 @@
       "kind": "sparkle",
       "count": 16
     },
-    "rays": 0.35,
-    "pattern": {
-      "kind": "mandala",
-      "opacity": 0.14
-    }
+    "rays": 0.35
   },
   "follow": "tint",
   "camera": "zoom",

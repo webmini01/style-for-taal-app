@@ -47,11 +47,7 @@
     "vignette": 0,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0,
-    "pattern": {
-      "kind": "mandala",
-      "opacity": 0.1
-    }
+    "glow": 0
   },
   "follow": "tint",
   "heroRule": true,
