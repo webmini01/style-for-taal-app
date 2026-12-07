@@ -59,7 +59,7 @@
   },
   "follow": "pulse",
   "maxWordsPerScene": 3,
-  "camera": "zoom",
+  "camera": "fade",
   "variants": [
     {
       "name": "Ocean",

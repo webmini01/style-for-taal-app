@@ -58,7 +58,7 @@
     "rays": 0.35
   },
   "follow": "pulse",
-  "camera": "zoom",
+  "camera": "fade",
   "variants": [
     {
       "name": "Royal red",

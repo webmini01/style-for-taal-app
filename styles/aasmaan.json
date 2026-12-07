@@ -1,0 +1,89 @@
+{
+  "id": "aasmaan",
+  "name": "Aasmaan",
+  "category": "simple",
+  "note": "Light sky gradient · calm",
+  "sample": "Naya din",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Eczar",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Eczar",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#BFDFFF",
+      "bg2": "#FFFFFF",
+      "text": "#12284A",
+      "dim": "#6E80A0",
+      "hero": "#1C64F2",
+      "heroNumber": "#1C64F2"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "rise",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "lift",
+  "camera": "fade",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Peach",
+      "pal": {
+        "bg": "#FFD3BA",
+        "bg2": "#FFFFFF",
+        "text": "#3A1E12",
+        "dim": "#9A7A6A",
+        "hero": "#D9480F",
+        "heroNumber": "#D9480F"
+      }
+    },
+    {
+      "name": "Lilac",
+      "pal": {
+        "bg": "#DCCBFF",
+        "bg2": "#FFFFFF",
+        "text": "#2A1A4A",
+        "dim": "#8A7AA8",
+        "hero": "#6A2FD8",
+        "heroNumber": "#6A2FD8"
+      }
+    },
+    {
+      "name": "Mint",
+      "pal": {
+        "bg": "#BFF0DA",
+        "bg2": "#FFFFFF",
+        "text": "#0F3B2A",
+        "dim": "#6E9284",
+        "hero": "#0C8A5A",
+        "heroNumber": "#0C8A5A"
+      }
+    }
+  ]
+}

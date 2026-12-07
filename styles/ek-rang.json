@@ -1,0 +1,89 @@
+{
+  "id": "ek-rang",
+  "name": "Ek Rang",
+  "category": "simple",
+  "note": "One bold colour · white words",
+  "sample": "Ek baat suno",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Poppins",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Poppins",
+        "weight": 800
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Palanquin Dark",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Palanquin Dark",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#2F4BFF",
+      "bg2": "#2F4BFF",
+      "text": "#FFFFFF",
+      "dim": "#C8D0FF",
+      "hero": "#FFE14D",
+      "heroNumber": "#FFE14D"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "lift",
+  "camera": "fade",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Red",
+      "pal": {
+        "bg": "#E03131",
+        "bg2": "#E03131",
+        "text": "#FFFFFF",
+        "dim": "#FFD0D0",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D"
+      }
+    },
+    {
+      "name": "Green",
+      "pal": {
+        "bg": "#1F9D55",
+        "bg2": "#1F9D55",
+        "text": "#FFFFFF",
+        "dim": "#CFF2DC",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#7B2FF7",
+        "bg2": "#7B2FF7",
+        "text": "#FFFFFF",
+        "dim": "#E0CCFF",
+        "hero": "#7CFFE0",
+        "heroNumber": "#7CFFE0"
+      }
+    }
+  ]
+}

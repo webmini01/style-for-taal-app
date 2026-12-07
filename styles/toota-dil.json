@@ -53,7 +53,7 @@
     }
   },
   "follow": "dim",
-  "camera": "rotate",
+  "camera": "fade",
   "shake": 0.006,
   "variants": [
     {

@@ -50,7 +50,7 @@
   },
   "follow": "lift",
   "heroRule": true,
-  "camera": "zoom",
+  "camera": "fade",
   "maxWordsPerScene": 4,
   "variants": [
     {

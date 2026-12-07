@@ -60,7 +60,7 @@
   "follow": "lift",
   "align": "left",
   "heroRule": true,
-  "camera": "fly",
+  "camera": "fade",
   "variants": [
     {
       "name": "Forest",

@@ -55,7 +55,7 @@
   },
   "follow": "pulse",
   "heroStyle": "box",
-  "camera": "zoom",
+  "camera": "fade",
   "variants": [
     {
       "name": "Mint",

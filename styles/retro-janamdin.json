@@ -1,0 +1,93 @@
+{
+  "id": "retro-janamdin",
+  "name": "Retro Janamdin",
+  "category": "birthday",
+  "note": "Butter yellow · retro letters · a little confetti",
+  "sample": "Happy Birthday",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Poppins",
+        "weight": 700
+      },
+      "hero": {
+        "family": "Shrikhand",
+        "weight": 400
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 700
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF1C9",
+      "bg2": "#FFF1C9",
+      "text": "#2B2A6B",
+      "dim": "#7A78A8",
+      "hero": "#FF4F5E",
+      "heroNumber": "#FF4F5E"
+    }
+  ],
+  "anims": {
+    "normal": "pop",
+    "hero": "stamp",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "particles": {
+      "kind": "confetti",
+      "count": 8
+    }
+  },
+  "follow": "lift",
+  "camera": "slide",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Mint",
+      "pal": {
+        "bg": "#D8F5E8",
+        "bg2": "#D8F5E8",
+        "text": "#123A2C",
+        "dim": "#6E9284",
+        "hero": "#FF4F5E",
+        "heroNumber": "#FF4F5E"
+      }
+    },
+    {
+      "name": "Pink",
+      "pal": {
+        "bg": "#FFE0EA",
+        "bg2": "#FFE0EA",
+        "text": "#3A1030",
+        "dim": "#9A7088",
+        "hero": "#2B6BFF",
+        "heroNumber": "#2B6BFF"
+      }
+    },
+    {
+      "name": "Sky",
+      "pal": {
+        "bg": "#DCEEFF",
+        "bg2": "#DCEEFF",
+        "text": "#14284A",
+        "dim": "#6E80A0",
+        "hero": "#FF6A00",
+        "heroNumber": "#FF6A00"
+      }
+    }
+  ]
+}

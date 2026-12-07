@@ -1,0 +1,89 @@
+{
+  "id": "halka-rang",
+  "name": "Halka Rang",
+  "category": "simple",
+  "note": "Soft pastel · dark words",
+  "sample": "Aaj ka din",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Outfit",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Outfit",
+        "weight": 800
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Anek Devanagari",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Anek Devanagari",
+        "weight": 800
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFE3D3",
+      "bg2": "#FFE3D3",
+      "text": "#3A1E12",
+      "dim": "#9A7A6A",
+      "hero": "#D9480F",
+      "heroNumber": "#D9480F"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "rise",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "lift",
+  "camera": "fade",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Mint",
+      "pal": {
+        "bg": "#D8F3E6",
+        "bg2": "#D8F3E6",
+        "text": "#0F3B2A",
+        "dim": "#6E9284",
+        "hero": "#0C8A5A",
+        "heroNumber": "#0C8A5A"
+      }
+    },
+    {
+      "name": "Lilac",
+      "pal": {
+        "bg": "#E9DFFF",
+        "bg2": "#E9DFFF",
+        "text": "#2A1A4A",
+        "dim": "#8A7AA8",
+        "hero": "#6A2FD8",
+        "heroNumber": "#6A2FD8"
+      }
+    },
+    {
+      "name": "Sky",
+      "pal": {
+        "bg": "#DCEBFF",
+        "bg2": "#DCEBFF",
+        "text": "#12284A",
+        "dim": "#6E80A0",
+        "hero": "#1C64F2",
+        "heroNumber": "#1C64F2"
+      }
+    }
+  ]
+}

@@ -60,7 +60,7 @@
   "follow": "tint",
   "transition": 0.7,
   "align": "left",
-  "camera": "fly",
+  "camera": "fade",
   "variants": [
     {
       "name": "Deep blue",

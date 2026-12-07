@@ -59,7 +59,7 @@
     }
   },
   "follow": "lift",
-  "camera": "zoom",
+  "camera": "fade",
   "variants": [
     {
       "name": "Black gold",

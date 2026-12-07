@@ -1,0 +1,90 @@
+{
+  "id": "tulsi",
+  "name": "Tulsi",
+  "category": "bhakti",
+  "note": "Tulsi green · gold word · peaceful",
+  "sample": "Hare Krishna",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Eczar",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Shrikhand",
+        "weight": 400
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#1F4D2B",
+      "bg2": "#1F4D2B",
+      "text": "#F6EFD9",
+      "dim": "#B5C7A8",
+      "hero": "#F2C76E",
+      "heroNumber": "#F2C76E"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "rise",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0.2,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "tint",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Maroon",
+      "pal": {
+        "bg": "#5C0B1E",
+        "bg2": "#5C0B1E",
+        "text": "#FBEBD8",
+        "dim": "#E2B9B0",
+        "hero": "#F2C76E",
+        "heroNumber": "#F2C76E"
+      }
+    },
+    {
+      "name": "Indigo",
+      "pal": {
+        "bg": "#1E2A6B",
+        "bg2": "#1E2A6B",
+        "text": "#EEF0FF",
+        "dim": "#A8B0D8",
+        "hero": "#FFD27A",
+        "heroNumber": "#FFD27A"
+      }
+    },
+    {
+      "name": "Black",
+      "pal": {
+        "bg": "#111111",
+        "bg2": "#111111",
+        "text": "#F5EBD0",
+        "dim": "#A39C90",
+        "hero": "#F2B33D",
+        "heroNumber": "#F2B33D"
+      }
+    }
+  ]
+}

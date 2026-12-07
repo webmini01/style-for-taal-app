@@ -56,7 +56,7 @@
     "glowAll": true
   },
   "follow": "tint",
-  "camera": "fly",
+  "camera": "fade",
   "variants": [
     {
       "name": "Aqua",

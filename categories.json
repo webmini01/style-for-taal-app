@@ -43,5 +43,10 @@
     "id": "shayari",
     "name": "Shayari",
     "emoji": "✍️"
+  },
+  {
+    "id": "simple",
+    "name": "Simple",
+    "emoji": "🎨"
   }
 ]

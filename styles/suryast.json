@@ -1,0 +1,89 @@
+{
+  "id": "suryast",
+  "name": "Suryast",
+  "category": "simple",
+  "note": "Sunset gradient · orange to pink",
+  "sample": "Shaam ho gayi",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Poppins",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Poppins",
+        "weight": 800
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Mukta",
+        "weight": 800
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FF7A45",
+      "bg2": "#E8336B",
+      "text": "#FFFFFF",
+      "dim": "#FFE0D6",
+      "hero": "#FFF27A",
+      "heroNumber": "#FFF27A"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "lift",
+  "camera": "fade",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Purple blue",
+      "pal": {
+        "bg": "#6A3DE8",
+        "bg2": "#2F80ED",
+        "text": "#FFFFFF",
+        "dim": "#D8E2FF",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D"
+      }
+    },
+    {
+      "name": "Teal green",
+      "pal": {
+        "bg": "#0FA3B1",
+        "bg2": "#3DDC97",
+        "text": "#FFFFFF",
+        "dim": "#D6FFF3",
+        "hero": "#FFF27A",
+        "heroNumber": "#FFF27A"
+      }
+    },
+    {
+      "name": "Red orange",
+      "pal": {
+        "bg": "#E03131",
+        "bg2": "#FF922B",
+        "text": "#FFFFFF",
+        "dim": "#FFE3D0",
+        "hero": "#FFF27A",
+        "heroNumber": "#FFF27A"
+      }
+    }
+  ]
+}

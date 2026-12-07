@@ -1,0 +1,89 @@
+{
+  "id": "gehra",
+  "name": "Gehra",
+  "category": "simple",
+  "note": "Deep gradient · night blue to purple",
+  "sample": "Sapne bade hain",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Space Grotesk",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Space Grotesk",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Rajdhani",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Rajdhani",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#0B1340",
+      "bg2": "#4A1A7A",
+      "text": "#FFFFFF",
+      "dim": "#B8B4E0",
+      "hero": "#5CE1FF",
+      "heroNumber": "#5CE1FF"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "lift",
+  "camera": "fade",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Wine",
+      "pal": {
+        "bg": "#2A0612",
+        "bg2": "#7A1430",
+        "text": "#FFFFFF",
+        "dim": "#E0B0C0",
+        "hero": "#FFC27A",
+        "heroNumber": "#FFC27A"
+      }
+    },
+    {
+      "name": "Forest",
+      "pal": {
+        "bg": "#04261A",
+        "bg2": "#0E6B4A",
+        "text": "#FFFFFF",
+        "dim": "#B0E0C8",
+        "hero": "#D4FF7A",
+        "heroNumber": "#D4FF7A"
+      }
+    },
+    {
+      "name": "Charcoal",
+      "pal": {
+        "bg": "#111111",
+        "bg2": "#3A3A3A",
+        "text": "#FFFFFF",
+        "dim": "#B0B0B0",
+        "hero": "#FFD23F",
+        "heroNumber": "#FFD23F"
+      }
+    }
+  ]
+}

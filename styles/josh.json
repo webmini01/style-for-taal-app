@@ -1,0 +1,98 @@
+{
+  "category": "motivation",
+  "maxWordsPerScene": 4,
+  "id": "josh",
+  "name": "Josh",
+  "note": "Bright teal · sticker letters · energetic",
+  "sample": "Rukna nahi hai",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Poppins",
+        "weight": 800
+      },
+      "hero": {
+        "family": "Archivo Black",
+        "weight": 400
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 700
+      },
+      "hero": {
+        "family": "Baloo 2",
+        "weight": 800
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#00A6A6",
+      "bg2": "#00A6A6",
+      "text": "#FFFFFF",
+      "dim": "#FFFFFF",
+      "rest": "#E0FFFA",
+      "hero": "#FFE14D",
+      "heroNumber": "#FFE14D"
+    }
+  ],
+  "anims": {
+    "normal": "pop",
+    "hero": "stamp",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "outline": {
+    "color": "#08323A",
+    "width": 0.07,
+    "shadow": "#08323A"
+  },
+  "follow": "lift",
+  "camera": "slide",
+  "variants": [
+    {
+      "name": "Orange",
+      "pal": {
+        "bg": "#FF7A18",
+        "bg2": "#FF7A18",
+        "text": "#FFFFFF",
+        "dim": "#FFFFFF",
+        "hero": "#FFF27A",
+        "heroNumber": "#FFF27A",
+        "rest": "#FFF0E0"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#7B2FF7",
+        "bg2": "#7B2FF7",
+        "text": "#FFFFFF",
+        "dim": "#FFFFFF",
+        "hero": "#7CFFE0",
+        "heroNumber": "#7CFFE0",
+        "rest": "#F0E6FF"
+      }
+    },
+    {
+      "name": "Red",
+      "pal": {
+        "bg": "#E03131",
+        "bg2": "#E03131",
+        "text": "#FFFFFF",
+        "dim": "#FFFFFF",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D",
+        "rest": "#FFE6E6"
+      }
+    }
+  ]
+}

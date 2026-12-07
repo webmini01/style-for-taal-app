@@ -56,7 +56,7 @@
     }
   },
   "follow": "pulse",
-  "camera": "zoom",
+  "camera": "fade",
   "shake": 0.006,
   "outline": {
     "color": "#7A1A00",
