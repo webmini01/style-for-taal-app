@@ -1,0 +1,96 @@
+{
+  "id": "tiranga",
+  "name": "Tiranga",
+  "category": "festival",
+  "note": "Saffron, white and green · Jai Hind",
+  "sample": "Jai Hind",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Poppins",
+        "weight": 700
+      },
+      "hero": {
+        "family": "Poppins",
+        "weight": 800
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 700
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFFFFF",
+      "bg2": "#FFF6EA",
+      "text": "#0B2A6F",
+      "dim": "#4A5D8A",
+      "hero": "grad:#FF8A1E,#E25A00",
+      "heroNumber": "#138808",
+      "light": "#FF9933"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "particles": {
+      "kind": "confetti",
+      "count": 10
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "heroRule": true,
+  "variants": [
+    {
+      "name": "Kesariya",
+      "pal": {
+        "bg": "#FF7A12",
+        "bg2": "#FFA54D",
+        "text": "#FFFFFF",
+        "dim": "#FFE9D2",
+        "hero": "#0B2A6F",
+        "heroNumber": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#0B6E27",
+        "bg2": "#159A3A",
+        "text": "#FFFFFF",
+        "dim": "#CFEBD6",
+        "hero": "#FFB347",
+        "heroNumber": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Neela Raat",
+      "pal": {
+        "bg": "#0A1A45",
+        "bg2": "#183273",
+        "text": "#FFFFFF",
+        "dim": "#B5C2E3",
+        "hero": "grad:#FFB062,#FF7A00",
+        "heroNumber": "#3FD160"
+      }
+    }
+  ]
+}

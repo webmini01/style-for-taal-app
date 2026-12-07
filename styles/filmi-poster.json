@@ -1,0 +1,95 @@
+{
+  "id": "filmi-poster",
+  "name": "Filmi Poster",
+  "category": "love",
+  "note": "Old film poster · thick outline · bold",
+  "sample": "Mohabbat Zindabad",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Anton",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Anton",
+        "weight": 400
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Yatra One",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#0D4B50",
+      "bg2": "#16707A",
+      "text": "#FFE14D",
+      "dim": "#FFE9A8",
+      "hero": "#FF3B2F",
+      "heroNumber": "#FF3B2F"
+    }
+  ],
+  "outline": {
+    "color": "#1A0700",
+    "width": 0.1,
+    "shadow": "#000000"
+  },
+  "anims": {
+    "normal": "slam",
+    "hero": "stamp",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0.07,
+    "vignette": 0.4,
+    "letterbox": 0,
+    "leak": 0.15,
+    "glow": 0
+  },
+  "follow": "underline",
+  "camera": "slide",
+  "transition": 0.6,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Laal Parda",
+      "pal": {
+        "bg": "#6E0B10",
+        "bg2": "#A3191E",
+        "text": "#FFE14D",
+        "dim": "#FFE9A8",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Peela",
+      "pal": {
+        "bg": "#E8A400",
+        "bg2": "#FFD23F",
+        "text": "#FFFFFF",
+        "dim": "#FFF3C4",
+        "hero": "#D7261E",
+        "heroNumber": "#D7261E"
+      }
+    },
+    {
+      "name": "Kaala",
+      "pal": {
+        "bg": "#0B0B0B",
+        "bg2": "#2A2A2A",
+        "text": "#FFFFFF",
+        "dim": "#D9D9D9",
+        "hero": "#FFD200",
+        "heroNumber": "#FFD200"
+      }
+    }
+  ]
+}

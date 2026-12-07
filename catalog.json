@@ -172,15 +172,6 @@
       "rev": "767e2cf463"
     },
     {
-      "id": "diya-roshni",
-      "name": "Diya Roshni",
-      "category": "festival",
-      "note": "Diwali night · row of diyas · rays",
-      "file": "styles/diya-roshni.json",
-      "thumb": "thumbs/diya-roshni.jpg",
-      "rev": "e5eb4c6720"
-    },
-    {
       "id": "dukaan-desi",
       "name": "Dukaan Desi",
       "category": "business",
@@ -206,6 +197,15 @@
       "file": "styles/ek-rang.json",
       "thumb": "thumbs/ek-rang.jpg",
       "rev": "1d2b2d0f90"
+    },
+    {
+      "id": "filmi-poster",
+      "name": "Filmi Poster",
+      "category": "love",
+      "note": "Old film poster · thick outline · bold",
+      "file": "styles/filmi-poster.json",
+      "thumb": "thumbs/filmi-poster.jpg",
+      "rev": "c87a90f8b3"
     },
     {
       "id": "gehra",
@@ -530,6 +530,15 @@
       "file": "styles/tanhai.json",
       "thumb": "thumbs/tanhai.jpg",
       "rev": "9b26e9465a"
+    },
+    {
+      "id": "tiranga",
+      "name": "Tiranga",
+      "category": "festival",
+      "note": "Saffron, white and green · Jai Hind",
+      "file": "styles/tiranga.json",
+      "thumb": "thumbs/tiranga.jpg",
+      "rev": "94e385202e"
     },
     {
       "id": "toota-dil",
