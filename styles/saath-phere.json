@@ -1,0 +1,96 @@
+{
+  "id": "saath-phere",
+  "name": "Saath Phere",
+  "category": "wedding",
+  "note": "Plain maroon · key word in a gold box",
+  "sample": "Saath Phere",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Playfair Display",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 800,
+        "italic": true
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Eczar",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#5C0B1E",
+      "bg2": "#5C0B1E",
+      "text": "#FFF4EA",
+      "dim": "#E2B9B0",
+      "hero": "#3A0612",
+      "heroNumber": "#3A0612",
+      "heroBox": "#F2C76E"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "stamp",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "heroStyle": "box",
+  "follow": "dim",
+  "align": "left",
+  "camera": "slide",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Navy",
+      "pal": {
+        "bg": "#0F1E3D",
+        "bg2": "#0F1E3D",
+        "text": "#F3EEE2",
+        "dim": "#A9B4C8",
+        "hero": "#0F1E3D",
+        "heroNumber": "#0F1E3D",
+        "heroBox": "#E8D3A3"
+      }
+    },
+    {
+      "name": "Black",
+      "pal": {
+        "bg": "#111111",
+        "bg2": "#111111",
+        "text": "#F5F0E6",
+        "dim": "#A39C90",
+        "hero": "#111111",
+        "heroNumber": "#111111",
+        "heroBox": "#F5F0E6"
+      }
+    },
+    {
+      "name": "Rose",
+      "pal": {
+        "bg": "#C9566E",
+        "bg2": "#C9566E",
+        "text": "#FFF6F0",
+        "dim": "#FFD6D6",
+        "hero": "#5C0B1E",
+        "heroNumber": "#5C0B1E",
+        "heroBox": "#FFF1E8"
+      }
+    }
+  ]
+}

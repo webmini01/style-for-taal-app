@@ -2,7 +2,7 @@
   "id": "shaam",
   "name": "Shaam",
   "category": "shayari",
-  "note": "Dusk purple-pink · gentle drift",
+  "note": "Sunset sky · dreamy and soft",
   "sample": "Shaam ho gayi teri yaad mein",
   "fonts": {
     "latn": {
@@ -54,5 +54,40 @@
       "count": 8
     }
   },
-  "follow": "tint"
+  "follow": "tint",
+  "variants": [
+    {
+      "name": "Orange dusk",
+      "pal": {
+        "bg": "#3A1A0A",
+        "bg2": "#E07A3F",
+        "text": "#FFF4EC",
+        "dim": "#F0C8B0",
+        "hero": "#FFE0B6",
+        "heroNumber": "#FFE0B6"
+      }
+    },
+    {
+      "name": "Blue dusk",
+      "pal": {
+        "bg": "#0F1A3A",
+        "bg2": "#5C7BC0",
+        "text": "#F0F4FF",
+        "dim": "#B8C4E8",
+        "hero": "#FFD3E0",
+        "heroNumber": "#FFD3E0"
+      }
+    },
+    {
+      "name": "Rose",
+      "pal": {
+        "bg": "#3A0F24",
+        "bg2": "#D46A8C",
+        "text": "#FFF0F5",
+        "dim": "#F0C0D0",
+        "hero": "#FFE3C8",
+        "heroNumber": "#FFE3C8"
+      }
+    }
+  ]
 }

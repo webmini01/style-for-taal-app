@@ -2,26 +2,26 @@
   "id": "party-time",
   "name": "Party Time",
   "category": "birthday",
-  "note": "Purple party · word in a pink box",
+  "note": "Disco purple · neon and rays",
   "sample": "Happy Birthday yaar",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Baloo 2",
-        "weight": 800
+        "family": "Poppins",
+        "weight": 600
       },
       "hero": {
-        "family": "Baloo 2",
-        "weight": 800
+        "family": "Shrikhand",
+        "weight": 400
       }
     },
     "deva": {
       "normal": {
         "family": "Baloo 2",
-        "weight": 800
+        "weight": 600
       },
       "hero": {
-        "family": "Baloo 2",
+        "family": "Sarpanch",
         "weight": 800
       }
     }
@@ -31,10 +31,10 @@
       "bg": "#2B0A5E",
       "bg2": "#7B2FF7",
       "text": "#FFFFFF",
-      "dim": "#E5D6FF",
-      "hero": "#FFFFFF",
+      "dim": "#D9C2FF",
+      "hero": "#FFE14D",
       "heroNumber": "#FFE14D",
-      "heroBox": "#FF4FA3"
+      "glow": "rgba(255,225,77,0.55)"
     }
   ],
   "anims": {
@@ -47,12 +47,53 @@
     "vignette": 0.3,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0,
+    "glow": 0.5,
     "particles": {
       "kind": "sparkle",
       "count": 20
-    }
+    },
+    "rays": 0.4,
+    "glowAll": true
   },
   "heroStyle": "box",
-  "follow": "pulse"
+  "follow": "pulse",
+  "camera": "rotate",
+  "variants": [
+    {
+      "name": "Pink disco",
+      "pal": {
+        "bg": "#3A0630",
+        "bg2": "#A3127A",
+        "text": "#FFFFFF",
+        "dim": "#F2B8E0",
+        "hero": "#7CFFE0",
+        "heroNumber": "#7CFFE0",
+        "glow": "rgba(124,255,224,0.55)"
+      }
+    },
+    {
+      "name": "Blue disco",
+      "pal": {
+        "bg": "#061A4A",
+        "bg2": "#1E4ACF",
+        "text": "#FFFFFF",
+        "dim": "#B8C8FF",
+        "hero": "#FF7AD9",
+        "heroNumber": "#FF7AD9",
+        "glow": "rgba(255,122,217,0.55)"
+      }
+    },
+    {
+      "name": "Green",
+      "pal": {
+        "bg": "#05301F",
+        "bg2": "#0E7A4A",
+        "text": "#FFFFFF",
+        "dim": "#B8F0D0",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D",
+        "glow": "rgba(255,225,77,0.55)"
+      }
+    }
+  ]
 }

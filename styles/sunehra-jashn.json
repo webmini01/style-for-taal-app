@@ -2,31 +2,32 @@
   "id": "sunehra-jashn",
   "name": "Sunehra Jashn",
   "category": "birthday",
-  "note": "Black and gold · big capitals",
+  "note": "Art deco · black and gold · light sweep",
   "sample": "Happy Birthday",
   "fonts": {
     "latn": {
       "normal": {
         "family": "Poppins",
         "weight": 600,
-        "tracking": 0.08,
+        "tracking": 0.12,
         "upper": true
       },
       "hero": {
         "family": "Anton",
         "weight": 400,
         "upper": true,
-        "tracking": 0.02
+        "tracking": 0.04
       }
     },
     "deva": {
       "normal": {
         "family": "Mukta",
-        "weight": 800
+        "weight": 700,
+        "tracking": 0.06
       },
       "hero": {
-        "family": "Rozha One",
-        "weight": 400
+        "family": "Sarpanch",
+        "weight": 800
       }
     }
   },
@@ -49,13 +50,51 @@
   "fx": {
     "grain": 0,
     "vignette": 0.5,
-    "letterbox": 0,
+    "letterbox": 0.06,
     "leak": 0,
     "glow": 0.45,
     "particles": {
       "kind": "sparkle",
-      "count": 18
-    }
+      "count": 8
+    },
+    "sweep": true,
+    "rays": 0.3
   },
-  "follow": "lift"
+  "follow": "lift",
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Champagne",
+      "pal": {
+        "bg": "#F3E9D6",
+        "bg2": "#FFF8EC",
+        "text": "#2A2210",
+        "dim": "#8A7A5A",
+        "hero": "#9A6B1F",
+        "heroNumber": "#9A6B1F"
+      }
+    },
+    {
+      "name": "Emerald",
+      "pal": {
+        "bg": "#04241A",
+        "bg2": "#0B4A35",
+        "text": "#F5EBD0",
+        "dim": "#B8C8A8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Navy",
+      "pal": {
+        "bg": "#050B1F",
+        "bg2": "#16285A",
+        "text": "#F5EBD0",
+        "dim": "#A8B0C8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    }
+  ]
 }

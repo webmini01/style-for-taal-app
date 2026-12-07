@@ -2,38 +2,39 @@
   "id": "corporate-blue",
   "name": "Corporate Blue",
   "category": "business",
-  "note": "Clean navy · line under each word",
+  "note": "Clean deck · left aligned · key word in a box",
   "sample": "Aapka bharosa hamari taakat",
   "fonts": {
     "latn": {
       "normal": {
         "family": "Inter",
-        "weight": 700
+        "weight": 500
       },
       "hero": {
-        "family": "Inter",
-        "weight": 800
+        "family": "Space Grotesk",
+        "weight": 700
       }
     },
     "deva": {
       "normal": {
-        "family": "Mukta",
-        "weight": 800
+        "family": "Anek Devanagari",
+        "weight": 500
       },
       "hero": {
-        "family": "Mukta",
-        "weight": 800
+        "family": "Anek Devanagari",
+        "weight": 700
       }
     }
   },
   "palettes": [
     {
       "bg": "#0A2540",
-      "bg2": "#123C66",
+      "bg2": "#0A2540",
       "text": "#FFFFFF",
-      "dim": "#A9C1DA",
-      "hero": "#4FC3F7",
-      "heroNumber": "#4FC3F7"
+      "dim": "#9AB0C8",
+      "hero": "#0A2540",
+      "heroNumber": "#4FC3F7",
+      "heroBox": "#4FC3F7"
     }
   ],
   "anims": {
@@ -48,5 +49,47 @@
     "leak": 0,
     "glow": 0
   },
-  "follow": "underline"
+  "follow": "underline",
+  "heroStyle": "box",
+  "align": "left",
+  "heroRule": true,
+  "camera": "slide",
+  "variants": [
+    {
+      "name": "Graphite",
+      "pal": {
+        "bg": "#1C1F24",
+        "bg2": "#1C1F24",
+        "text": "#FFFFFF",
+        "dim": "#9AA0A8",
+        "hero": "#1C1F24",
+        "heroNumber": "#1C1F24",
+        "heroBox": "#FFD23F"
+      }
+    },
+    {
+      "name": "Green",
+      "pal": {
+        "bg": "#0B3D2E",
+        "bg2": "#0B3D2E",
+        "text": "#FFFFFF",
+        "dim": "#9CC8B4",
+        "hero": "#0B3D2E",
+        "heroNumber": "#0B3D2E",
+        "heroBox": "#7CE0B0"
+      }
+    },
+    {
+      "name": "White",
+      "pal": {
+        "bg": "#F5F7FA",
+        "bg2": "#F5F7FA",
+        "text": "#0A2540",
+        "dim": "#6E7E92",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF",
+        "heroBox": "#0A2540"
+      }
+    }
+  ]
 }

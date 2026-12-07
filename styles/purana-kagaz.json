@@ -2,7 +2,7 @@
   "id": "purana-kagaz",
   "name": "Purana Kagaz",
   "category": "shayari",
-  "note": "Old paper · ink red word",
+  "note": "Old paper · ink · handwritten",
   "sample": "Woh pehli mulaqat",
   "fonts": {
     "latn": {
@@ -51,5 +51,40 @@
     "glow": 0
   },
   "follow": "tint",
-  "heroRule": true
+  "heroRule": true,
+  "variants": [
+    {
+      "name": "White paper",
+      "pal": {
+        "bg": "#F4F1EA",
+        "bg2": "#FFFFFF",
+        "text": "#2A2218",
+        "dim": "#8A7E6E",
+        "hero": "#7A1F1F",
+        "heroNumber": "#7A1F1F"
+      }
+    },
+    {
+      "name": "Grey",
+      "pal": {
+        "bg": "#D9D6CF",
+        "bg2": "#ECEAE4",
+        "text": "#24221E",
+        "dim": "#7A766E",
+        "hero": "#1D3557",
+        "heroNumber": "#1D3557"
+      }
+    },
+    {
+      "name": "Blue paper",
+      "pal": {
+        "bg": "#DCE6EE",
+        "bg2": "#EEF3F7",
+        "text": "#14243A",
+        "dim": "#6E7E92",
+        "hero": "#1D3557",
+        "heroNumber": "#1D3557"
+      }
+    }
+  ]
 }

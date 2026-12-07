@@ -2,7 +2,7 @@
   "id": "chand-raat",
   "name": "Chand Raat",
   "category": "festival",
-  "note": "Crescent moon · twinkling stars",
+  "note": "Moon and stars · night blue",
   "sample": "Chand Mubarak",
   "fonts": {
     "latn": {
@@ -54,5 +54,40 @@
       "count": 30
     }
   },
-  "follow": "tint"
+  "follow": "tint",
+  "variants": [
+    {
+      "name": "Teal night",
+      "pal": {
+        "bg": "#04201F",
+        "bg2": "#0D3F3B",
+        "text": "#E8F6F3",
+        "dim": "#9CC2BC",
+        "hero": "grad:#FFF3C4,#D4A84B",
+        "heroNumber": "grad:#FFF3C4,#D4A84B"
+      }
+    },
+    {
+      "name": "Purple night",
+      "pal": {
+        "bg": "#120A2A",
+        "bg2": "#2E1F5E",
+        "text": "#F0EBFF",
+        "dim": "#ABA0D0",
+        "hero": "grad:#FFF3C4,#D4A84B",
+        "heroNumber": "grad:#FFF3C4,#D4A84B"
+      }
+    },
+    {
+      "name": "Black",
+      "pal": {
+        "bg": "#050505",
+        "bg2": "#1A1A1A",
+        "text": "#F2F2F2",
+        "dim": "#9A9A9A",
+        "hero": "grad:#FFF3C4,#D4A84B",
+        "heroNumber": "grad:#FFF3C4,#D4A84B"
+      }
+    }
+  ]
 }

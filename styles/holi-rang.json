@@ -2,7 +2,7 @@
   "id": "holi-rang",
   "name": "Holi Rang",
   "category": "festival",
-  "note": "Bright colours · sticker words",
+  "note": "Bright colours · sticker outline",
   "sample": "Happy Holi",
   "fonts": {
     "latn": {
@@ -58,5 +58,44 @@
     "shadow": "#1B0B2E"
   },
   "follow": "pulse",
-  "maxWordsPerScene": 3
+  "maxWordsPerScene": 3,
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Ocean",
+      "pal": {
+        "bg": "#00B4D8",
+        "bg2": "#90E0EF",
+        "text": "#FFFFFF",
+        "dim": "#FFFFFF",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D",
+        "rest": "#E0F7FF"
+      }
+    },
+    {
+      "name": "Lime",
+      "pal": {
+        "bg": "#38B000",
+        "bg2": "#FFE66D",
+        "text": "#FFFFFF",
+        "dim": "#FFFFFF",
+        "hero": "#FF4FA3",
+        "heroNumber": "#FF4FA3",
+        "rest": "#F0FFE0"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#9D4EDD",
+        "bg2": "#FF8FAB",
+        "text": "#FFFFFF",
+        "dim": "#FFFFFF",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D",
+        "rest": "#F6E8FF"
+      }
+    }
+  ]
 }

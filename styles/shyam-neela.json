@@ -2,17 +2,17 @@
   "id": "shyam-neela",
   "name": "Shyam Neela",
   "category": "bhakti",
-  "note": "Krishna blue · soft lights",
+  "note": "Peacock blue · bokeh · devotional",
   "sample": "Radhe Radhe",
   "fonts": {
     "latn": {
       "normal": {
         "family": "Poppins",
-        "weight": 600
+        "weight": 500
       },
       "hero": {
-        "family": "Amita",
-        "weight": 700
+        "family": "Shrikhand",
+        "weight": 400
       }
     },
     "deva": {
@@ -21,21 +21,21 @@
         "weight": 500
       },
       "hero": {
-        "family": "Amita",
-        "weight": 700
+        "family": "Yatra One",
+        "weight": 400
       }
     }
   },
   "palettes": [
     {
-      "bg": "#06143A",
-      "bg2": "#1B3B8A",
-      "text": "#EAF0FF",
-      "dim": "#A9B8E0",
+      "bg": "#062A3A",
+      "bg2": "#0B5A6B",
+      "text": "#EAF8FF",
+      "dim": "#9CC4D0",
       "hero": "#FFD27A",
       "heroNumber": "#FFD27A",
-      "glow": "rgba(255,210,120,0.55)",
-      "light": "#CFE0FF"
+      "glow": "rgba(255,210,120,0.5)",
+      "light": "#BFF0FF"
     }
   ],
   "anims": {
@@ -52,7 +52,47 @@
     "particles": {
       "kind": "bokeh",
       "count": 10
+    },
+    "pattern": {
+      "kind": "dots",
+      "opacity": 0.08
     }
   },
-  "follow": "tint"
+  "follow": "tint",
+  "camera": "slide",
+  "variants": [
+    {
+      "name": "Krishna blue",
+      "pal": {
+        "bg": "#06143A",
+        "bg2": "#1B3B8A",
+        "text": "#EAF0FF",
+        "dim": "#A9B8E0",
+        "hero": "#FFD27A",
+        "heroNumber": "#FFD27A"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#1A0A3A",
+        "bg2": "#4A2A8A",
+        "text": "#F3EEFF",
+        "dim": "#B8A8E0",
+        "hero": "#FFD27A",
+        "heroNumber": "#FFD27A"
+      }
+    },
+    {
+      "name": "Green",
+      "pal": {
+        "bg": "#04261A",
+        "bg2": "#0B5A3B",
+        "text": "#EAFFF4",
+        "dim": "#9CC8B0",
+        "hero": "#FFD27A",
+        "heroNumber": "#FFD27A"
+      }
+    }
+  ]
 }

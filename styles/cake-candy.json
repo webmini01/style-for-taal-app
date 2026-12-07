@@ -2,7 +2,7 @@
   "id": "cake-candy",
   "name": "Cake Candy",
   "category": "birthday",
-  "note": "Pastel sweet · bouncy words",
+  "note": "Frosting pink · key word in a box",
   "sample": "Aaj tumhara din hai",
   "fonts": {
     "latn": {
@@ -29,11 +29,12 @@
   "palettes": [
     {
       "bg": "#FFE5F1",
-      "bg2": "#E6F0FF",
+      "bg2": "#FFE5F1",
       "text": "#3A2A5A",
-      "dim": "#6A5A8A",
-      "hero": "#FF4F8B",
-      "light": "#FFB3D1"
+      "dim": "#9A86B0",
+      "hero": "#FFFFFF",
+      "heroNumber": "#FFFFFF",
+      "heroBox": "#FF4F8B"
     }
   ],
   "anims": {
@@ -52,5 +53,45 @@
       "count": 6
     }
   },
-  "follow": "pulse"
+  "follow": "pulse",
+  "heroStyle": "box",
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Mint",
+      "pal": {
+        "bg": "#DFF7EE",
+        "bg2": "#DFF7EE",
+        "text": "#123A2C",
+        "dim": "#6E9284",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF",
+        "heroBox": "#12B886"
+      }
+    },
+    {
+      "name": "Butter",
+      "pal": {
+        "bg": "#FFF3C4",
+        "bg2": "#FFF3C4",
+        "text": "#3A2A00",
+        "dim": "#8E7A40",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF",
+        "heroBox": "#F08C00"
+      }
+    },
+    {
+      "name": "Sky",
+      "pal": {
+        "bg": "#E3F0FF",
+        "bg2": "#E3F0FF",
+        "text": "#14284A",
+        "dim": "#6E80A0",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF",
+        "heroBox": "#3B82F6"
+      }
+    }
+  ]
 }

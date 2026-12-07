@@ -2,30 +2,31 @@
   "id": "pahad",
   "name": "Pahad",
   "category": "motivation",
-  "note": "Mountain blue · steady rise",
+  "note": "Mountain dawn · left aligned · flies in",
   "sample": "Mehnat ka koi shortcut nahi",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Khand",
-        "weight": 700,
+        "family": "Space Grotesk",
+        "weight": 500,
         "upper": true,
         "tracking": 0.04
       },
       "hero": {
-        "family": "Khand",
+        "family": "Space Grotesk",
         "weight": 700,
         "upper": true
       }
     },
     "deva": {
       "normal": {
-        "family": "Khand",
-        "weight": 700
+        "family": "Rajdhani",
+        "weight": 600
       },
       "hero": {
-        "family": "Khand",
-        "weight": 700
+        "family": "Rajdhani",
+        "weight": 700,
+        "upper": true
       }
     }
   },
@@ -56,5 +57,43 @@
       "count": 12
     }
   },
-  "follow": "lift"
+  "follow": "lift",
+  "align": "left",
+  "heroRule": true,
+  "camera": "fly",
+  "variants": [
+    {
+      "name": "Forest",
+      "pal": {
+        "bg": "#0B2014",
+        "bg2": "#1E4D2B",
+        "text": "#E6F5EA",
+        "dim": "#9AC0A4",
+        "hero": "#FFD166",
+        "heroNumber": "#FFD166"
+      }
+    },
+    {
+      "name": "Dawn",
+      "pal": {
+        "bg": "#2A1A3A",
+        "bg2": "#C06C5A",
+        "text": "#FFF1EA",
+        "dim": "#E0B8B0",
+        "hero": "#FFE0A0",
+        "heroNumber": "#FFE0A0"
+      }
+    },
+    {
+      "name": "Slate",
+      "pal": {
+        "bg": "#1A1E24",
+        "bg2": "#3A4452",
+        "text": "#EEF1F5",
+        "dim": "#9AA4B2",
+        "hero": "#7FD3FF",
+        "heroNumber": "#7FD3FF"
+      }
+    }
+  ]
 }

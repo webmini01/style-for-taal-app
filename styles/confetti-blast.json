@@ -2,42 +2,45 @@
   "id": "confetti-blast",
   "name": "Confetti Blast",
   "category": "birthday",
-  "note": "Purple party · confetti falling",
+  "note": "Hot orange · confetti burst · loud",
   "sample": "Happy Birthday",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Baloo 2",
-        "weight": 800
+        "family": "Anton",
+        "weight": 400,
+        "upper": true
       },
       "hero": {
-        "family": "Baloo 2",
-        "weight": 800
+        "family": "Anton",
+        "weight": 400,
+        "upper": true
       }
     },
     "deva": {
       "normal": {
-        "family": "Baloo 2",
-        "weight": 800
+        "family": "Khand",
+        "weight": 600
       },
       "hero": {
-        "family": "Baloo 2",
-        "weight": 800
+        "family": "Khand",
+        "weight": 700,
+        "upper": true
       }
     }
   },
   "palettes": [
     {
-      "bg": "#22074A",
-      "bg2": "#6A1FD0",
+      "bg": "#FF5E3A",
+      "bg2": "#FF9A3A",
       "text": "#FFFFFF",
-      "dim": "#E3D3FF",
+      "dim": "#FFE0CC",
       "hero": "#FFE14D",
       "heroNumber": "#FFE14D"
     }
   ],
   "anims": {
-    "normal": "pop",
+    "normal": "slam",
     "hero": "stamp",
     "number": "counter"
   },
@@ -52,5 +55,46 @@
       "count": 28
     }
   },
-  "follow": "pulse"
+  "follow": "pulse",
+  "camera": "zoom",
+  "shake": 0.006,
+  "outline": {
+    "color": "#7A1A00",
+    "width": 0.05
+  },
+  "variants": [
+    {
+      "name": "Teal",
+      "pal": {
+        "bg": "#00A6A6",
+        "bg2": "#2EC4B6",
+        "text": "#FFFFFF",
+        "dim": "#D9FFFA",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D"
+      }
+    },
+    {
+      "name": "Pink",
+      "pal": {
+        "bg": "#FF4F8B",
+        "bg2": "#FF8FB1",
+        "text": "#FFFFFF",
+        "dim": "#FFE3EC",
+        "hero": "#FFF27A",
+        "heroNumber": "#FFF27A"
+      }
+    },
+    {
+      "name": "Blue",
+      "pal": {
+        "bg": "#3A5BFF",
+        "bg2": "#6B8BFF",
+        "text": "#FFFFFF",
+        "dim": "#DDE4FF",
+        "hero": "#FFE14D",
+        "heroNumber": "#FFE14D"
+      }
+    }
+  ]
 }

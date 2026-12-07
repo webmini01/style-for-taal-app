@@ -2,7 +2,7 @@
   "id": "kandeel",
   "name": "Kandeel",
   "category": "love",
-  "note": "Sky lanterns rising · night blue",
+  "note": "Night sky · floating lanterns · handwritten",
   "sample": "Har raat tumhari",
   "fonts": {
     "latn": {
@@ -53,5 +53,41 @@
       "count": 10
     }
   },
-  "follow": "tint"
+  "follow": "tint",
+  "camera": "slide",
+  "variants": [
+    {
+      "name": "Dusk",
+      "pal": {
+        "bg": "#1E1030",
+        "bg2": "#4A2350",
+        "text": "#FFF1F7",
+        "dim": "#CFA8C0",
+        "hero": "#FFC870",
+        "heroNumber": "#FFC870"
+      }
+    },
+    {
+      "name": "Teal",
+      "pal": {
+        "bg": "#04201F",
+        "bg2": "#0F4A47",
+        "text": "#ECFFFB",
+        "dim": "#9CC8C2",
+        "hero": "#FFD58A",
+        "heroNumber": "#FFD58A"
+      }
+    },
+    {
+      "name": "Ember",
+      "pal": {
+        "bg": "#1A0B05",
+        "bg2": "#4A2008",
+        "text": "#FFF3E6",
+        "dim": "#D0A888",
+        "hero": "#FFB46A",
+        "heroNumber": "#FFB46A"
+      }
+    }
+  ]
 }

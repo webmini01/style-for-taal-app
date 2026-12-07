@@ -1,0 +1,90 @@
+{
+  "id": "utsav",
+  "name": "Utsav",
+  "category": "festival",
+  "note": "Plain marigold · bold and festive",
+  "sample": "Shubh Utsav",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Bricolage Grotesque",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Shrikhand",
+        "weight": 400
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Eczar",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFB627",
+      "bg2": "#FFB627",
+      "text": "#3A1400",
+      "dim": "#7A4A10",
+      "hero": "#8B0A1A",
+      "heroNumber": "#8B0A1A"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "zoomIn",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "lift",
+  "heroRule": true,
+  "camera": "zoom",
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Sindoor",
+      "pal": {
+        "bg": "#B3121F",
+        "bg2": "#B3121F",
+        "text": "#FFF1D6",
+        "dim": "#F2B9A0",
+        "hero": "#FFD36E",
+        "heroNumber": "#FFD36E"
+      }
+    },
+    {
+      "name": "Peacock",
+      "pal": {
+        "bg": "#0F5257",
+        "bg2": "#0F5257",
+        "text": "#F4F1E6",
+        "dim": "#9CC0BE",
+        "hero": "#FFC857",
+        "heroNumber": "#FFC857"
+      }
+    },
+    {
+      "name": "Ivory",
+      "pal": {
+        "bg": "#F7F0E3",
+        "bg2": "#F7F0E3",
+        "text": "#3A1400",
+        "dim": "#9A7A5A",
+        "hero": "#B3121F",
+        "heroNumber": "#B3121F"
+      }
+    }
+  ]
+}

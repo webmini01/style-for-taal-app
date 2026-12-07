@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated": "2026-12-02",
+  "updated": "2026-12-07",
   "categories": [
     {
       "id": "love",
@@ -53,37 +53,28 @@
       "id": "aag",
       "name": "Aag",
       "category": "motivation",
-      "note": "Black fire · sparks rising · shining word",
+      "note": "Fire letters · embers rising",
       "file": "styles/aag.json",
       "thumb": "thumbs/aag.jpg",
-      "rev": "66dc67a303"
-    },
-    {
-      "id": "aarti",
-      "name": "Aarti",
-      "category": "bhakti",
-      "note": "Temple lamps · saffron mandala",
-      "file": "styles/aarti.json",
-      "thumb": "thumbs/aarti.jpg",
-      "rev": "27d3965dd0"
+      "rev": "04a5ba7059"
     },
     {
       "id": "baarish-yaad",
       "name": "Baarish ki Yaad",
       "category": "sad",
-      "note": "Blue night rain · soft light",
+      "note": "Rainy window · handwritten memory",
       "file": "styles/baarish-yaad.json",
       "thumb": "thumbs/baarish-yaad.jpg",
-      "rev": "da34a14bcd"
+      "rev": "ba0dbe27f9"
     },
     {
       "id": "baraat",
       "name": "Baraat",
       "category": "wedding",
-      "note": "Party night · confetti and gold",
+      "note": "Royal purple · gold rays · confetti",
       "file": "styles/baraat.json",
       "thumb": "thumbs/baraat.jpg",
-      "rev": "647613cc8d"
+      "rev": "c98213fafb"
     },
     {
       "id": "brand-poster",
@@ -98,253 +89,253 @@
       "id": "cake-candy",
       "name": "Cake Candy",
       "category": "birthday",
-      "note": "Pastel sweet · bouncy words",
+      "note": "Frosting pink · key word in a box",
       "file": "styles/cake-candy.json",
       "thumb": "thumbs/cake-candy.jpg",
-      "rev": "db46e4adad"
+      "rev": "d12f3dd4fc"
     },
     {
       "id": "chand-raat",
       "name": "Chand Raat",
       "category": "festival",
-      "note": "Crescent moon · twinkling stars",
+      "note": "Moon and stars · night blue",
       "file": "styles/chand-raat.json",
       "thumb": "thumbs/chand-raat.jpg",
-      "rev": "30dd88ebbc"
+      "rev": "d3a9cf9ee2"
     },
     {
       "id": "confetti-blast",
       "name": "Confetti Blast",
       "category": "birthday",
-      "note": "Purple party · confetti falling",
+      "note": "Hot orange · confetti burst · loud",
       "file": "styles/confetti-blast.json",
       "thumb": "thumbs/confetti-blast.jpg",
-      "rev": "5141217c7b"
+      "rev": "2d5b4afde7"
     },
     {
       "id": "corporate-blue",
       "name": "Corporate Blue",
       "category": "business",
-      "note": "Clean navy · line under each word",
+      "note": "Clean deck · left aligned · key word in a box",
       "file": "styles/corporate-blue.json",
       "thumb": "thumbs/corporate-blue.jpg",
-      "rev": "afe85dff05"
+      "rev": "cea17c4468"
     },
     {
       "id": "dil-hi-dil",
       "name": "Dil hi Dil",
       "category": "love",
-      "note": "Pink hearts all over · bouncy",
+      "note": "Bubble pink · hearts round the key word",
       "file": "styles/dil-hi-dil.json",
       "thumb": "thumbs/dil-hi-dil.jpg",
-      "rev": "8132d565a3"
+      "rev": "e22ccc2aad"
     },
     {
       "id": "dil-se",
       "name": "Dil Se",
       "category": "love",
-      "note": "Soft pink · heart by the key word",
+      "note": "Love letter · left aligned · marker",
       "file": "styles/dil-se.json",
       "thumb": "thumbs/dil-se.jpg",
-      "rev": "c4a923e53b"
+      "rev": "767e2cf463"
     },
     {
       "id": "diya-roshni",
       "name": "Diya Roshni",
       "category": "festival",
-      "note": "Diwali gold · warm sparkles",
+      "note": "Diwali night · row of diyas · rays",
       "file": "styles/diya-roshni.json",
       "thumb": "thumbs/diya-roshni.jpg",
-      "rev": "fb309ee1db"
-    },
-    {
-      "id": "diye-ki-qatar",
-      "name": "Diye ki Qatar",
-      "category": "festival",
-      "note": "A row of diyas · rising sparks",
-      "file": "styles/diye-ki-qatar.json",
-      "thumb": "thumbs/diye-ki-qatar.jpg",
-      "rev": "2ed72b3194"
+      "rev": "e5eb4c6720"
     },
     {
       "id": "dukaan-desi",
       "name": "Dukaan Desi",
       "category": "business",
-      "note": "Warm cream · desi stamp",
+      "note": "Desi shop board · rangoli · cream",
       "file": "styles/dukaan-desi.json",
       "thumb": "thumbs/dukaan-desi.jpg",
-      "rev": "e9418d9f75"
+      "rev": "89412ab0bc"
     },
     {
       "id": "eid-chand",
       "name": "Eid ka Chand",
       "category": "festival",
-      "note": "Teal night · golden moonlight",
+      "note": "Ivory and teal · mandala · elegant",
       "file": "styles/eid-chand.json",
       "thumb": "thumbs/eid-chand.jpg",
-      "rev": "e1d630056a"
+      "rev": "4ff7501f2d"
     },
     {
       "id": "gulaal",
       "name": "Gulaal",
       "category": "festival",
-      "note": "Holi colour clouds · bright words",
+      "note": "White with colour powder · playful",
       "file": "styles/gulaal.json",
       "thumb": "thumbs/gulaal.jpg",
-      "rev": "21a7097d44"
+      "rev": "de9d780252"
     },
     {
       "id": "gulab-baarish",
       "name": "Gulab Baarish",
       "category": "love",
-      "note": "Rose petals falling · deep red",
+      "note": "Wine red · falling petals · romantic",
       "file": "styles/gulab-baarish.json",
       "thumb": "thumbs/gulab-baarish.jpg",
-      "rev": "9e689ad615"
+      "rev": "ac4fce6362"
     },
     {
       "id": "holi-rang",
       "name": "Holi Rang",
       "category": "festival",
-      "note": "Bright colours · sticker words",
+      "note": "Bright colours · sticker outline",
       "file": "styles/holi-rang.json",
       "thumb": "thumbs/holi-rang.jpg",
-      "rev": "989713317e"
+      "rev": "733c9a5f92"
     },
     {
       "id": "ishq-sitara",
       "name": "Ishq Sitara",
       "category": "love",
-      "note": "Starry night · glowing pink word",
+      "note": "Neon glow on black · words fly in",
       "file": "styles/ishq-sitara.json",
       "thumb": "thumbs/ishq-sitara.jpg",
-      "rev": "0ba903207e"
+      "rev": "79b97235d9"
     },
     {
       "id": "jeet",
       "name": "Jeet",
       "category": "motivation",
-      "note": "Black and red · hard hitting",
+      "note": "Black and red box · bars · hard cuts",
       "file": "styles/jeet.json",
       "thumb": "thumbs/jeet.jpg",
-      "rev": "f7b2f455db"
+      "rev": "50e7a6f272"
     },
     {
       "id": "kalam-raat",
       "name": "Kalam aur Raat",
       "category": "shayari",
-      "note": "Ink black · written as it is said",
+      "note": "Pen at night · words written by hand",
       "file": "styles/kalam-raat.json",
       "thumb": "thumbs/kalam-raat.jpg",
-      "rev": "4dbf608430"
+      "rev": "ed5c08c509"
     },
     {
       "id": "kandeel",
       "name": "Kandeel",
       "category": "love",
-      "note": "Sky lanterns rising · night blue",
+      "note": "Night sky · floating lanterns · handwritten",
       "file": "styles/kandeel.json",
       "thumb": "thumbs/kandeel.jpg",
-      "rev": "12ef75adea"
+      "rev": "af1f8176cb"
     },
     {
       "id": "mandir-deep",
       "name": "Mandir Deep",
       "category": "bhakti",
-      "note": "Temple lamps · golden word",
+      "note": "Temple glow · mandala · golden rays",
       "file": "styles/mandir-deep.json",
       "thumb": "thumbs/mandir-deep.jpg",
-      "rev": "a481c75c97"
-    },
-    {
-      "id": "mehendi",
-      "name": "Mehendi",
-      "category": "wedding",
-      "note": "Mehendi green · golden rangoli",
-      "file": "styles/mehendi.json",
-      "thumb": "thumbs/mehendi.jpg",
-      "rev": "f40dff60b8"
+      "rev": "4ef381b2de"
     },
     {
       "id": "mohabbat",
       "name": "Mohabbat",
       "category": "love",
-      "note": "Deep maroon · golden italic word",
+      "note": "Old film · sepia · grain and black bars",
       "file": "styles/mohabbat.json",
       "thumb": "thumbs/mohabbat.jpg",
-      "rev": "2d90234c52"
+      "rev": "64791967bf"
     },
     {
       "id": "naya-saal",
       "name": "Naya Saal",
       "category": "festival",
-      "note": "Midnight party · confetti and light",
+      "note": "Big gold type · light sweeps across",
       "file": "styles/naya-saal.json",
       "thumb": "thumbs/naya-saal.jpg",
-      "rev": "0a755ef989"
+      "rev": "6bb31e6151"
     },
     {
       "id": "offer-blast",
       "name": "Offer Blast",
       "category": "business",
-      "note": "Yellow sale · red price box",
+      "note": "Sale yellow · red price box",
       "file": "styles/offer-blast.json",
       "thumb": "thumbs/offer-blast.jpg",
-      "rev": "7a232d7e84"
+      "rev": "7f7ac1d74a"
     },
     {
       "id": "om-shanti",
       "name": "Om Shanti",
       "category": "bhakti",
-      "note": "Saffron glow · calm words",
+      "note": "Bright saffron · calm and holy",
       "file": "styles/om-shanti.json",
       "thumb": "thumbs/om-shanti.jpg",
-      "rev": "7d01862717"
+      "rev": "55a8d01d9b"
     },
     {
       "id": "pahad",
       "name": "Pahad",
       "category": "motivation",
-      "note": "Mountain blue · steady rise",
+      "note": "Mountain dawn · left aligned · flies in",
       "file": "styles/pahad.json",
       "thumb": "thumbs/pahad.jpg",
-      "rev": "a22f228ee9"
+      "rev": "f68c4e6438"
     },
     {
       "id": "party-time",
       "name": "Party Time",
       "category": "birthday",
-      "note": "Purple party · word in a pink box",
+      "note": "Disco purple · neon and rays",
       "file": "styles/party-time.json",
       "thumb": "thumbs/party-time.jpg",
-      "rev": "d71e2be1c2"
+      "rev": "563ddde2c8"
     },
     {
       "id": "pastel-party",
       "name": "Pastel Party",
       "category": "birthday",
-      "note": "Soft pastel · confetti on white",
+      "note": "Lilac pastel · yellow marker · left aligned",
       "file": "styles/pastel-party.json",
       "thumb": "thumbs/pastel-party.jpg",
-      "rev": "984cd8145d"
+      "rev": "6d67107bba"
+    },
+    {
+      "id": "pavitra",
+      "name": "Pavitra",
+      "category": "bhakti",
+      "note": "Plain cream · saffron word · calm",
+      "file": "styles/pavitra.json",
+      "thumb": "thumbs/pavitra.jpg",
+      "rev": "e97b83d9c1"
     },
     {
       "id": "purana-kagaz",
       "name": "Purana Kagaz",
       "category": "shayari",
-      "note": "Old paper · ink red word",
+      "note": "Old paper · ink · handwritten",
       "file": "styles/purana-kagaz.json",
       "thumb": "thumbs/purana-kagaz.jpg",
-      "rev": "21d530708c"
+      "rev": "7b41c0313c"
+    },
+    {
+      "id": "saath-phere",
+      "name": "Saath Phere",
+      "category": "wedding",
+      "note": "Plain maroon · key word in a gold box",
+      "file": "styles/saath-phere.json",
+      "thumb": "thumbs/saath-phere.jpg",
+      "rev": "44523a1bfe"
     },
     {
       "id": "sardi-ki-raat",
       "name": "Sardi ki Raat",
       "category": "sad",
-      "note": "Snow falling · cold blue",
+      "note": "Winter fog · soft and pale",
       "file": "styles/sardi-ki-raat.json",
       "thumb": "thumbs/sardi-ki-raat.jpg",
-      "rev": "10aa2e986a"
+      "rev": "de6f5cfe89"
     },
     {
       "id": "save-the-date",
@@ -356,76 +347,85 @@
       "rev": "7c2ff40ef1"
     },
     {
-      "id": "shaadi-mubarak",
-      "name": "Shaadi Mubarak",
-      "category": "wedding",
-      "note": "Maroon and gold · turning mandala",
-      "file": "styles/shaadi-mubarak.json",
-      "thumb": "thumbs/shaadi-mubarak.jpg",
-      "rev": "2b44b5ad24"
-    },
-    {
       "id": "shaam",
       "name": "Shaam",
       "category": "shayari",
-      "note": "Dusk purple-pink · gentle drift",
+      "note": "Sunset sky · dreamy and soft",
       "file": "styles/shaam.json",
       "thumb": "thumbs/shaam.jpg",
-      "rev": "2dbab910d9"
+      "rev": "6db0ee7dd9"
+    },
+    {
+      "id": "shubh-vivah",
+      "name": "Shubh Vivah",
+      "category": "wedding",
+      "note": "Plain ivory · classic serif · premium",
+      "file": "styles/shubh-vivah.json",
+      "thumb": "thumbs/shubh-vivah.jpg",
+      "rev": "6452e6b147"
     },
     {
       "id": "shyam-neela",
       "name": "Shyam Neela",
       "category": "bhakti",
-      "note": "Krishna blue · soft lights",
+      "note": "Peacock blue · bokeh · devotional",
       "file": "styles/shyam-neela.json",
       "thumb": "thumbs/shyam-neela.jpg",
-      "rev": "a278ef9a53"
+      "rev": "f6d8037a6e"
     },
     {
       "id": "subah-josh",
       "name": "Subah ka Josh",
       "category": "motivation",
-      "note": "Sunrise orange · bold words",
+      "note": "Sunrise orange · rays · white box",
       "file": "styles/subah-josh.json",
       "thumb": "thumbs/subah-josh.jpg",
-      "rev": "af46ba047a"
+      "rev": "009dce9004"
     },
     {
       "id": "sunehra-jashn",
       "name": "Sunehra Jashn",
       "category": "birthday",
-      "note": "Black and gold · big capitals",
+      "note": "Art deco · black and gold · light sweep",
       "file": "styles/sunehra-jashn.json",
       "thumb": "thumbs/sunehra-jashn.jpg",
-      "rev": "ef7a76cb29"
+      "rev": "0334dccb10"
     },
     {
       "id": "taaron-ki-raat",
       "name": "Taaron ki Raat",
       "category": "shayari",
-      "note": "Starry sky · moon · quiet words",
+      "note": "Black night · glowing stars · left aligned",
       "file": "styles/taaron-ki-raat.json",
       "thumb": "thumbs/taaron-ki-raat.jpg",
-      "rev": "bbbfb9f63a"
+      "rev": "1c352b0c95"
     },
     {
       "id": "tanhai",
       "name": "Tanhai",
       "category": "sad",
-      "note": "Black and grey · quiet rain",
+      "note": "Minimal black · left aligned · quiet",
       "file": "styles/tanhai.json",
       "thumb": "thumbs/tanhai.jpg",
-      "rev": "80f02772f7"
+      "rev": "9b26e9465a"
     },
     {
       "id": "toota-dil",
       "name": "Toota Dil",
       "category": "sad",
-      "note": "Dark red · hand-written word",
+      "note": "Broken words · glitch · cold red",
       "file": "styles/toota-dil.json",
       "thumb": "thumbs/toota-dil.jpg",
-      "rev": "bb9991956c"
+      "rev": "0c8932e8f5"
+    },
+    {
+      "id": "utsav",
+      "name": "Utsav",
+      "category": "festival",
+      "note": "Plain marigold · bold and festive",
+      "file": "styles/utsav.json",
+      "thumb": "thumbs/utsav.jpg",
+      "rev": "a24d512a7c"
     }
   ]
 }

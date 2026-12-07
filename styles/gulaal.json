@@ -2,7 +2,7 @@
   "id": "gulaal",
   "name": "Gulaal",
   "category": "festival",
-  "note": "Holi colour clouds · bright words",
+  "note": "White with colour powder · playful",
   "sample": "Bura na mano Holi hai",
   "fonts": {
     "latn": {
@@ -53,5 +53,40 @@
     }
   },
   "follow": "pulse",
-  "maxWordsPerScene": 3
+  "maxWordsPerScene": 3,
+  "variants": [
+    {
+      "name": "Mint",
+      "pal": {
+        "bg": "#EAFBF3",
+        "bg2": "#FFFFFF",
+        "text": "#103A2A",
+        "dim": "#6E9284",
+        "hero": "#00A86B",
+        "heroNumber": "#00A86B"
+      }
+    },
+    {
+      "name": "Yellow",
+      "pal": {
+        "bg": "#FFF8DC",
+        "bg2": "#FFFFFF",
+        "text": "#3A2A00",
+        "dim": "#8E7A40",
+        "hero": "#FF6A00",
+        "heroNumber": "#FF6A00"
+      }
+    },
+    {
+      "name": "Lilac",
+      "pal": {
+        "bg": "#F4EEFF",
+        "bg2": "#FFFFFF",
+        "text": "#2B1B3D",
+        "dim": "#8A7A9E",
+        "hero": "#7B2FF7",
+        "heroNumber": "#7B2FF7"
+      }
+    }
+  ]
 }

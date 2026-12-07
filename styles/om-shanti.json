@@ -2,7 +2,7 @@
   "id": "om-shanti",
   "name": "Om Shanti",
   "category": "bhakti",
-  "note": "Saffron glow · calm words",
+  "note": "Bright saffron · calm and holy",
   "sample": "Om Namah Shivaya",
   "fonts": {
     "latn": {
@@ -54,5 +54,40 @@
     }
   },
   "follow": "tint",
-  "transition": 0.7
+  "transition": 0.7,
+  "variants": [
+    {
+      "name": "Haldi",
+      "pal": {
+        "bg": "#FFD23F",
+        "bg2": "#FFF0A8",
+        "text": "#3A1400",
+        "dim": "#7A5A20",
+        "hero": "#7A0000",
+        "heroNumber": "#7A0000"
+      }
+    },
+    {
+      "name": "White",
+      "pal": {
+        "bg": "#FFF8EE",
+        "bg2": "#FFFFFF",
+        "text": "#3A1400",
+        "dim": "#9A7A5A",
+        "hero": "#B34700",
+        "heroNumber": "#B34700"
+      }
+    },
+    {
+      "name": "Rani",
+      "pal": {
+        "bg": "#C2185B",
+        "bg2": "#E86A9A",
+        "text": "#FFFFFF",
+        "dim": "#FFD6E6",
+        "hero": "#FFE9A8",
+        "heroNumber": "#FFE9A8"
+      }
+    }
+  ]
 }

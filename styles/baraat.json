@@ -2,7 +2,7 @@
   "id": "baraat",
   "name": "Baraat",
   "category": "wedding",
-  "note": "Party night · confetti and gold",
+  "note": "Royal purple · gold rays · confetti",
   "sample": "Aaj hai baraat",
   "fonts": {
     "latn": {
@@ -54,7 +54,44 @@
     "particles": {
       "kind": "confetti",
       "count": 26
-    }
+    },
+    "rays": 0.35
   },
-  "follow": "pulse"
+  "follow": "pulse",
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Royal red",
+      "pal": {
+        "bg": "#3A0510",
+        "bg2": "#7A0F25",
+        "text": "#FFFFFF",
+        "dim": "#F0C0C8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Emerald",
+      "pal": {
+        "bg": "#04261A",
+        "bg2": "#0B5A3B",
+        "text": "#FFFFFF",
+        "dim": "#B8DCC8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Midnight",
+      "pal": {
+        "bg": "#0A0F2A",
+        "bg2": "#1E2A6B",
+        "text": "#FFFFFF",
+        "dim": "#B8C0E8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    }
+  ]
 }

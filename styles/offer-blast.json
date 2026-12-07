@@ -2,7 +2,7 @@
   "id": "offer-blast",
   "name": "Offer Blast",
   "category": "business",
-  "note": "Yellow sale · red price box",
+  "note": "Sale yellow · red price box",
   "sample": "Aaj 50% off",
   "fonts": {
     "latn": {
@@ -54,5 +54,43 @@
   "heroStyle": "box",
   "follow": "pulse",
   "punch": 0.025,
-  "maxWordsPerScene": 3
+  "maxWordsPerScene": 3,
+  "variants": [
+    {
+      "name": "Red",
+      "pal": {
+        "bg": "#E03131",
+        "bg2": "#F25A5A",
+        "text": "#FFFFFF",
+        "dim": "#FFE0E0",
+        "hero": "#E03131",
+        "heroNumber": "#E03131",
+        "heroBox": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Black",
+      "pal": {
+        "bg": "#111111",
+        "bg2": "#262626",
+        "text": "#FFFFFF",
+        "dim": "#B0B0B0",
+        "hero": "#111111",
+        "heroNumber": "#111111",
+        "heroBox": "#FFD000"
+      }
+    },
+    {
+      "name": "Green",
+      "pal": {
+        "bg": "#2F9E44",
+        "bg2": "#51CF66",
+        "text": "#FFFFFF",
+        "dim": "#DDF5E2",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF",
+        "heroBox": "#111111"
+      }
+    }
+  ]
 }

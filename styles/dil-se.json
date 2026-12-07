@@ -2,22 +2,23 @@
   "id": "dil-se",
   "name": "Dil Se",
   "category": "love",
-  "note": "Soft pink · heart by the key word",
+  "note": "Love letter · left aligned · marker",
   "sample": "Dil se tumhara",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Poppins",
-        "weight": 600
+        "family": "Instrument Serif",
+        "weight": 400
       },
       "hero": {
-        "family": "Rozha One",
-        "weight": 400
+        "family": "Playfair Display",
+        "weight": 800,
+        "italic": true
       }
     },
     "deva": {
       "normal": {
-        "family": "Mukta",
+        "family": "Eczar",
         "weight": 500
       },
       "hero": {
@@ -28,12 +29,13 @@
   },
   "palettes": [
     {
-      "bg": "#FFD6E0",
-      "bg2": "#FFF2F6",
-      "text": "#5A1030",
-      "dim": "#8A4A62",
+      "bg": "#FBF3EA",
+      "bg2": "#FBF3EA",
+      "text": "#4A1428",
+      "dim": "#A07A84",
       "hero": "#E0115F",
-      "light": "#FF7FA8"
+      "heroNumber": "#E0115F",
+      "marker": "#FFC2D4"
     }
   ],
   "anims": {
@@ -43,15 +45,52 @@
   },
   "fx": {
     "grain": 0,
-    "vignette": 0.1,
+    "vignette": 0,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0,
-    "particles": {
-      "kind": "hearts",
-      "count": 8
-    }
+    "glow": 0
   },
-  "heroStyle": "heart",
-  "follow": "pulse"
+  "heroStyle": "marker",
+  "follow": "pulse",
+  "align": "left",
+  "heroRule": true,
+  "camera": "slide",
+  "variants": [
+    {
+      "name": "Ink",
+      "pal": {
+        "bg": "#F4F1EC",
+        "bg2": "#F4F1EC",
+        "text": "#1D3557",
+        "dim": "#7A879A",
+        "hero": "#1D3557",
+        "heroNumber": "#1D3557",
+        "marker": "#BFD7FF"
+      }
+    },
+    {
+      "name": "Sage",
+      "pal": {
+        "bg": "#E8EFE3",
+        "bg2": "#E8EFE3",
+        "text": "#22361F",
+        "dim": "#7A8C72",
+        "hero": "#2F6B3A",
+        "heroNumber": "#2F6B3A",
+        "marker": "#CDE8B5"
+      }
+    },
+    {
+      "name": "Night",
+      "pal": {
+        "bg": "#14101A",
+        "bg2": "#14101A",
+        "text": "#F6EDF2",
+        "dim": "#A898A2",
+        "hero": "#FF7AA8",
+        "heroNumber": "#FF7AA8",
+        "marker": "#5A1E3A"
+      }
+    }
+  ]
 }

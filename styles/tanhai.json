@@ -2,7 +2,7 @@
   "id": "tanhai",
   "name": "Tanhai",
   "category": "sad",
-  "note": "Black and grey · quiet rain",
+  "note": "Minimal black · left aligned · quiet",
   "sample": "Ab koi nahi apna",
   "fonts": {
     "latn": {
@@ -45,16 +45,49 @@
     "number": "counter"
   },
   "fx": {
-    "grain": 0.06,
-    "vignette": 0.6,
-    "letterbox": 0,
+    "grain": 0.08,
+    "vignette": 0.3,
+    "letterbox": 0.1,
     "leak": 0,
-    "glow": 0.2,
-    "particles": {
-      "kind": "rain",
-      "count": 12
-    }
+    "glow": 0
   },
   "follow": "dim",
-  "transition": 0.7
+  "transition": 0.7,
+  "align": "left",
+  "camera": "fade",
+  "variants": [
+    {
+      "name": "Paper",
+      "pal": {
+        "bg": "#EDEBE6",
+        "bg2": "#EDEBE6",
+        "text": "#2A2A2A",
+        "dim": "#8A8A8A",
+        "hero": "#000000",
+        "heroNumber": "#000000"
+      }
+    },
+    {
+      "name": "Navy",
+      "pal": {
+        "bg": "#0A1020",
+        "bg2": "#0A1020",
+        "text": "#D3DAE6",
+        "dim": "#7A8498",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Brown",
+      "pal": {
+        "bg": "#17120E",
+        "bg2": "#17120E",
+        "text": "#E0D6CC",
+        "dim": "#8E8072",
+        "hero": "#F2D2A9",
+        "heroNumber": "#F2D2A9"
+      }
+    }
+  ]
 }

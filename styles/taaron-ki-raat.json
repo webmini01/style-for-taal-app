@@ -2,24 +2,24 @@
   "id": "taaron-ki-raat",
   "name": "Taaron ki Raat",
   "category": "shayari",
-  "note": "Starry sky · moon · quiet words",
+  "note": "Black night · glowing stars · left aligned",
   "sample": "Taare gin ke raat guzri",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Tiro Devanagari Hindi",
+        "family": "Instrument Serif",
         "weight": 400
       },
       "hero": {
-        "family": "Tiro Devanagari Hindi",
+        "family": "Instrument Serif",
         "weight": 400,
         "italic": true
       }
     },
     "deva": {
       "normal": {
-        "family": "Tiro Devanagari Hindi",
-        "weight": 400
+        "family": "Eczar",
+        "weight": 500
       },
       "hero": {
         "family": "Tiro Devanagari Hindi",
@@ -30,14 +30,14 @@
   },
   "palettes": [
     {
-      "bg": "#03081A",
-      "bg2": "#141E44",
+      "bg": "#030305",
+      "bg2": "#0A0A14",
       "text": "#E8EBF7",
-      "dim": "#9AA3C6",
+      "dim": "#8E92A8",
       "hero": "#FFE7A8",
       "heroNumber": "#FFE7A8",
-      "glow": "rgba(255,230,160,0.4)",
-      "light": "#FFF6DA"
+      "glow": "rgba(255,231,168,0.5)",
+      "light": "#FFF4D6"
     }
   ],
   "anims": {
@@ -48,15 +48,52 @@
   "fx": {
     "grain": 0,
     "vignette": 0.45,
-    "letterbox": 0,
+    "letterbox": 0.06,
     "leak": 0,
-    "glow": 0.3,
-    "moon": 0.8,
+    "glow": 0.35,
     "particles": {
       "kind": "stars",
-      "count": 34
-    }
+      "count": 26
+    },
+    "glowAll": true
   },
   "follow": "tint",
-  "transition": 0.7
+  "transition": 0.7,
+  "align": "left",
+  "camera": "fly",
+  "variants": [
+    {
+      "name": "Deep blue",
+      "pal": {
+        "bg": "#03081A",
+        "bg2": "#141E44",
+        "text": "#E8EBF7",
+        "dim": "#8E98C0",
+        "hero": "#FFE7A8",
+        "heroNumber": "#FFE7A8"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#0A0414",
+        "bg2": "#1E0E36",
+        "text": "#F0EAFF",
+        "dim": "#A49AC0",
+        "hero": "#FFD0F0",
+        "heroNumber": "#FFD0F0"
+      }
+    },
+    {
+      "name": "Teal",
+      "pal": {
+        "bg": "#021212",
+        "bg2": "#0A2A2A",
+        "text": "#E6F5F3",
+        "dim": "#8EB0AC",
+        "hero": "#B8FFF0",
+        "heroNumber": "#B8FFF0"
+      }
+    }
+  ]
 }

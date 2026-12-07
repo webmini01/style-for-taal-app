@@ -2,7 +2,7 @@
   "id": "dukaan-desi",
   "name": "Dukaan Desi",
   "category": "business",
-  "note": "Warm cream · desi stamp",
+  "note": "Desi shop board · rangoli · cream",
   "sample": "Shuddh desi ghee",
   "fonts": {
     "latn": {
@@ -48,7 +48,46 @@
     "vignette": 0.2,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0
+    "glow": 0,
+    "pattern": {
+      "kind": "rangoli",
+      "opacity": 0.08
+    }
   },
-  "follow": "lift"
+  "follow": "lift",
+  "variants": [
+    {
+      "name": "Green shop",
+      "pal": {
+        "bg": "#EAF5E4",
+        "bg2": "#D6EDCB",
+        "text": "#1F3317",
+        "dim": "#6B8060",
+        "hero": "#2B8A3E",
+        "heroNumber": "#2B8A3E"
+      }
+    },
+    {
+      "name": "Blue",
+      "pal": {
+        "bg": "#E6F0FA",
+        "bg2": "#CFE1F5",
+        "text": "#14284A",
+        "dim": "#6E80A0",
+        "hero": "#1C5DA8",
+        "heroNumber": "#1C5DA8"
+      }
+    },
+    {
+      "name": "Red",
+      "pal": {
+        "bg": "#FFE9E4",
+        "bg2": "#FFD2C8",
+        "text": "#3A0E08",
+        "dim": "#9A6A60",
+        "hero": "#C92A2A",
+        "heroNumber": "#C92A2A"
+      }
+    }
+  ]
 }

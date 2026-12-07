@@ -2,7 +2,7 @@
   "id": "kalam-raat",
   "name": "Kalam aur Raat",
   "category": "shayari",
-  "note": "Ink black · written as it is said",
+  "note": "Pen at night · words written by hand",
   "sample": "Kuch baatein ankahi",
   "fonts": {
     "latn": {
@@ -53,5 +53,40 @@
       "count": 10
     }
   },
-  "follow": "underline"
+  "follow": "underline",
+  "variants": [
+    {
+      "name": "Navy ink",
+      "pal": {
+        "bg": "#0A1020",
+        "bg2": "#1A2240",
+        "text": "#E6EAF5",
+        "dim": "#8E98B0",
+        "hero": "#E8C77A",
+        "heroNumber": "#E8C77A"
+      }
+    },
+    {
+      "name": "Brown",
+      "pal": {
+        "bg": "#1A120C",
+        "bg2": "#2E2218",
+        "text": "#EFE4D6",
+        "dim": "#A0907C",
+        "hero": "#F0C27A",
+        "heroNumber": "#F0C27A"
+      }
+    },
+    {
+      "name": "Green",
+      "pal": {
+        "bg": "#0E1A14",
+        "bg2": "#1E2E24",
+        "text": "#E4EFE6",
+        "dim": "#90A898",
+        "hero": "#E8D27A",
+        "heroNumber": "#E8D27A"
+      }
+    }
+  ]
 }

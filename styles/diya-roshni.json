@@ -2,7 +2,7 @@
   "id": "diya-roshni",
   "name": "Diya Roshni",
   "category": "festival",
-  "note": "Diwali gold · warm sparkles",
+  "note": "Diwali night · row of diyas · rays",
   "sample": "Shubh Deepawali",
   "fonts": {
     "latn": {
@@ -28,13 +28,13 @@
   },
   "palettes": [
     {
-      "bg": "#1A0A00",
-      "bg2": "#5A2600",
+      "bg": "#1A0603",
+      "bg2": "#4A1808",
       "text": "#FFE9C4",
-      "dim": "#E3BE8A",
+      "dim": "#D9B07A",
       "hero": "gold",
       "heroNumber": "gold",
-      "light": "#FFC861"
+      "light": "#FF9D2E"
     }
   ],
   "anims": {
@@ -49,9 +49,46 @@
     "leak": 0.2,
     "glow": 0.5,
     "particles": {
-      "kind": "sparkle",
-      "count": 20
-    }
+      "kind": "embers",
+      "count": 16
+    },
+    "diyas": 7,
+    "rays": 0.25
   },
-  "follow": "tint"
+  "follow": "tint",
+  "variants": [
+    {
+      "name": "Maroon",
+      "pal": {
+        "bg": "#2A0508",
+        "bg2": "#5C0F18",
+        "text": "#FFE9D6",
+        "dim": "#D9A8A0",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#1A0A2A",
+        "bg2": "#3E1A5A",
+        "text": "#F7E9FF",
+        "dim": "#C0A8D6",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Midnight",
+      "pal": {
+        "bg": "#070A1A",
+        "bg2": "#1A2250",
+        "text": "#EEF0FF",
+        "dim": "#A8B0D8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    }
+  ]
 }

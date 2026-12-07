@@ -2,56 +2,100 @@
   "id": "ishq-sitara",
   "name": "Ishq Sitara",
   "category": "love",
-  "note": "Starry night · glowing pink word",
+  "note": "Neon glow on black · words fly in",
   "sample": "Tum mere sitare ho",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Poppins",
+        "family": "Outfit",
         "weight": 600
       },
       "hero": {
-        "family": "Amita",
-        "weight": 700
+        "family": "Bricolage Grotesque",
+        "weight": 800
       }
     },
     "deva": {
       "normal": {
-        "family": "Mukta",
-        "weight": 500
+        "family": "Palanquin Dark",
+        "weight": 600
       },
       "hero": {
-        "family": "Amita",
-        "weight": 700
+        "family": "Yatra One",
+        "weight": 400
       }
     }
   },
   "palettes": [
     {
-      "bg": "#0B0820",
-      "bg2": "#3A1C6B",
+      "bg": "#07060F",
+      "bg2": "#07060F",
       "text": "#F4EEFF",
-      "dim": "#B9A9DA",
-      "hero": "#FFB3D9",
-      "glow": "rgba(255,120,200,0.7)",
-      "light": "#FFE7F5"
+      "dim": "#A79FC0",
+      "hero": "#FF6EC7",
+      "heroNumber": "#FF6EC7",
+      "glow": "rgba(255,110,199,0.6)",
+      "light": "#FFB3E6"
     }
   ],
   "anims": {
-    "normal": "fade",
-    "hero": "bloom",
+    "normal": "blurIn",
+    "hero": "zoomIn",
     "number": "counter"
   },
   "fx": {
     "grain": 0,
-    "vignette": 0.45,
+    "vignette": 0.3,
     "letterbox": 0,
     "leak": 0,
-    "glow": 0.5,
+    "glow": 0.6,
     "particles": {
-      "kind": "sparkle",
+      "kind": "stars",
       "count": 16
-    }
+    },
+    "glowAll": true
   },
-  "follow": "tint"
+  "follow": "tint",
+  "camera": "fly",
+  "variants": [
+    {
+      "name": "Aqua",
+      "pal": {
+        "bg": "#03080F",
+        "bg2": "#03080F",
+        "text": "#EAFBFF",
+        "dim": "#9FC0C8",
+        "hero": "#4FF0FF",
+        "heroNumber": "#4FF0FF",
+        "glow": "rgba(79,240,255,0.6)",
+        "light": "#B3F7FF"
+      }
+    },
+    {
+      "name": "Gold",
+      "pal": {
+        "bg": "#0A0804",
+        "bg2": "#0A0804",
+        "text": "#FFF6E0",
+        "dim": "#C8B89A",
+        "hero": "#FFD36E",
+        "heroNumber": "#FFD36E",
+        "glow": "rgba(255,211,110,0.6)",
+        "light": "#FFE7A8"
+      }
+    },
+    {
+      "name": "Violet",
+      "pal": {
+        "bg": "#0A0414",
+        "bg2": "#0A0414",
+        "text": "#F3EAFF",
+        "dim": "#B0A0C8",
+        "hero": "#B98CFF",
+        "heroNumber": "#B98CFF",
+        "glow": "rgba(185,140,255,0.6)",
+        "light": "#D9C2FF"
+      }
+    }
+  ]
 }

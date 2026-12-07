@@ -2,27 +2,27 @@
   "id": "mandir-deep",
   "name": "Mandir Deep",
   "category": "bhakti",
-  "note": "Temple lamps · golden word",
+  "note": "Temple glow · mandala · golden rays",
   "sample": "Jai Shri Ram",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Tiro Devanagari Hindi",
-        "weight": 400
+        "family": "Playfair Display",
+        "weight": 500
       },
       "hero": {
-        "family": "Amita",
-        "weight": 700
+        "family": "Playfair Display",
+        "weight": 800
       }
     },
     "deva": {
       "normal": {
-        "family": "Tiro Devanagari Hindi",
-        "weight": 400
+        "family": "Eczar",
+        "weight": 500
       },
       "hero": {
-        "family": "Amita",
-        "weight": 700
+        "family": "Rozha One",
+        "weight": 400
       }
     }
   },
@@ -51,7 +51,48 @@
     "particles": {
       "kind": "sparkle",
       "count": 16
+    },
+    "rays": 0.35,
+    "pattern": {
+      "kind": "mandala",
+      "opacity": 0.14
     }
   },
-  "follow": "tint"
+  "follow": "tint",
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Saffron",
+      "pal": {
+        "bg": "#4A1A00",
+        "bg2": "#A34700",
+        "text": "#FFF0D6",
+        "dim": "#E0B88A",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Maroon",
+      "pal": {
+        "bg": "#2A0508",
+        "bg2": "#5C0F18",
+        "text": "#FFE9D6",
+        "dim": "#D9A8A0",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Night blue",
+      "pal": {
+        "bg": "#050B1F",
+        "bg2": "#16285A",
+        "text": "#EEF0FF",
+        "dim": "#A8B0D8",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    }
+  ]
 }

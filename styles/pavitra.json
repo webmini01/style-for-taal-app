@@ -1,0 +1,91 @@
+{
+  "id": "pavitra",
+  "name": "Pavitra",
+  "category": "bhakti",
+  "note": "Plain cream · saffron word · calm",
+  "sample": "Jai Shri Krishna",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Poppins",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF8EC",
+      "bg2": "#FFF8EC",
+      "text": "#3A1400",
+      "dim": "#9A7A5A",
+      "hero": "#C1440E",
+      "heroNumber": "#C1440E"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "rise",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "underline",
+  "heroRule": true,
+  "camera": "fade",
+  "transition": 0.8,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Saffron",
+      "pal": {
+        "bg": "#F28C28",
+        "bg2": "#F28C28",
+        "text": "#2A0A00",
+        "dim": "#6B3410",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Tulsi",
+      "pal": {
+        "bg": "#E7F0DC",
+        "bg2": "#E7F0DC",
+        "text": "#1F3317",
+        "dim": "#6B8060",
+        "hero": "#2F6B3A",
+        "heroNumber": "#2F6B3A"
+      }
+    },
+    {
+      "name": "Night",
+      "pal": {
+        "bg": "#120A04",
+        "bg2": "#120A04",
+        "text": "#F6E7CF",
+        "dim": "#A89275",
+        "hero": "#F2B33D",
+        "heroNumber": "#F2B33D"
+      }
+    }
+  ]
+}

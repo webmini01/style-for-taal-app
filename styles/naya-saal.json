@@ -2,14 +2,15 @@
   "id": "naya-saal",
   "name": "Naya Saal",
   "category": "festival",
-  "note": "Midnight party · confetti and light",
+  "note": "Big gold type · light sweeps across",
   "sample": "Happy New Year",
   "fonts": {
     "latn": {
       "normal": {
-        "family": "Poppins",
-        "weight": 800,
-        "upper": true
+        "family": "Bebas Neue",
+        "weight": 400,
+        "upper": true,
+        "tracking": 0.08
       },
       "hero": {
         "family": "Anton",
@@ -19,12 +20,12 @@
     },
     "deva": {
       "normal": {
-        "family": "Mukta",
-        "weight": 800
+        "family": "Teko",
+        "weight": 500
       },
       "hero": {
-        "family": "Khand",
-        "weight": 700
+        "family": "Sarpanch",
+        "weight": 800
       }
     }
   },
@@ -57,5 +58,41 @@
       "count": 24
     }
   },
-  "follow": "lift"
+  "follow": "lift",
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Black gold",
+      "pal": {
+        "bg": "#000000",
+        "bg2": "#1A1408",
+        "text": "#FFFFFF",
+        "dim": "#B8A880",
+        "hero": "gold",
+        "heroNumber": "gold"
+      }
+    },
+    {
+      "name": "Wine",
+      "pal": {
+        "bg": "#1A0510",
+        "bg2": "#4A0F2A",
+        "text": "#FFFFFF",
+        "dim": "#D0A0B8",
+        "hero": "grad:#FFFFFF,#FFD36E",
+        "heroNumber": "grad:#FFFFFF,#FFD36E"
+      }
+    },
+    {
+      "name": "Electric",
+      "pal": {
+        "bg": "#020A20",
+        "bg2": "#0A2A6B",
+        "text": "#FFFFFF",
+        "dim": "#9AB4E8",
+        "hero": "#7FE7FF",
+        "heroNumber": "#7FE7FF"
+      }
+    }
+  ]
 }

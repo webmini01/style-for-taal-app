@@ -2,7 +2,7 @@
   "id": "dil-hi-dil",
   "name": "Dil hi Dil",
   "category": "love",
-  "note": "Pink hearts all over · bouncy",
+  "note": "Bubble pink · hearts round the key word",
   "sample": "Dil tumhara hai",
   "fonts": {
     "latn": {
@@ -29,11 +29,11 @@
   "palettes": [
     {
       "bg": "#FF8FB1",
-      "bg2": "#FFC2D4",
+      "bg2": "#FF8FB1",
       "text": "#FFFFFF",
-      "dim": "#FFF0F5",
+      "dim": "#FFE3EC",
       "hero": "#7A0A35",
-      "light": "#FFFFFF"
+      "heroNumber": "#7A0A35"
     }
   ],
   "anims": {
@@ -43,14 +43,51 @@
   },
   "fx": {
     "grain": 0,
-    "vignette": 0.1,
+    "vignette": 0,
     "letterbox": 0,
     "leak": 0,
     "glow": 0,
     "pattern": {
       "kind": "hearts",
-      "opacity": 0.3
+      "opacity": 0.1
     }
   },
-  "follow": "pulse"
+  "follow": "pulse",
+  "heroStyle": "heart",
+  "camera": "zoom",
+  "variants": [
+    {
+      "name": "Lilac",
+      "pal": {
+        "bg": "#C9A7FF",
+        "bg2": "#C9A7FF",
+        "text": "#FFFFFF",
+        "dim": "#F1E8FF",
+        "hero": "#4A1070",
+        "heroNumber": "#4A1070"
+      }
+    },
+    {
+      "name": "Peach",
+      "pal": {
+        "bg": "#FFB59A",
+        "bg2": "#FFB59A",
+        "text": "#FFFFFF",
+        "dim": "#FFE8DE",
+        "hero": "#7A2A10",
+        "heroNumber": "#7A2A10"
+      }
+    },
+    {
+      "name": "Mint",
+      "pal": {
+        "bg": "#8FE3C4",
+        "bg2": "#8FE3C4",
+        "text": "#FFFFFF",
+        "dim": "#E3FAF1",
+        "hero": "#0E4A35",
+        "heroNumber": "#0E4A35"
+      }
+    }
+  ]
 }

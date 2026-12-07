@@ -2,7 +2,7 @@
   "id": "mohabbat",
   "name": "Mohabbat",
   "category": "love",
-  "note": "Deep maroon · golden italic word",
+  "note": "Old film · sepia · grain and black bars",
   "sample": "Mohabbat ho gayi",
   "fonts": {
     "latn": {
@@ -32,13 +32,12 @@
   },
   "palettes": [
     {
-      "bg": "#2B0710",
-      "bg2": "#6B1027",
-      "text": "#F6E7E1",
-      "dim": "#C9A2A0",
-      "hero": "gold",
-      "heroNumber": "gold",
-      "light": "#FFD98A"
+      "bg": "#2A1E14",
+      "bg2": "#4A3524",
+      "text": "#F3E6D0",
+      "dim": "#B8A182",
+      "hero": "#E8B96A",
+      "heroNumber": "#E8B96A"
     }
   ],
   "anims": {
@@ -47,16 +46,48 @@
     "number": "counter"
   },
   "fx": {
-    "grain": 0,
-    "vignette": 0.5,
-    "letterbox": 0,
-    "leak": 0,
-    "glow": 0.4,
-    "particles": {
-      "kind": "dust",
-      "count": 12
-    }
+    "grain": 0.12,
+    "vignette": 0.55,
+    "letterbox": 0.08,
+    "leak": 0.25,
+    "glow": 0
   },
   "follow": "tint",
-  "heroRule": true
+  "heroRule": true,
+  "camera": "fade",
+  "variants": [
+    {
+      "name": "Mono",
+      "pal": {
+        "bg": "#151515",
+        "bg2": "#2A2A2A",
+        "text": "#EDEDED",
+        "dim": "#9A9A9A",
+        "hero": "#FFFFFF",
+        "heroNumber": "#FFFFFF"
+      }
+    },
+    {
+      "name": "Wine",
+      "pal": {
+        "bg": "#2B0710",
+        "bg2": "#4A0E1E",
+        "text": "#F6E7E1",
+        "dim": "#C09A98",
+        "hero": "#F2C4A0",
+        "heroNumber": "#F2C4A0"
+      }
+    },
+    {
+      "name": "Teal film",
+      "pal": {
+        "bg": "#0F2422",
+        "bg2": "#1E3B38",
+        "text": "#EAF1E8",
+        "dim": "#9AB4AC",
+        "hero": "#E9D29A",
+        "heroNumber": "#E9D29A"
+      }
+    }
+  ]
 }

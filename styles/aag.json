@@ -2,7 +2,7 @@
   "id": "aag",
   "name": "Aag",
   "category": "motivation",
-  "note": "Black fire · sparks rising · shining word",
+  "note": "Fire letters · embers rising",
   "sample": "Andar ki aag jagao",
   "fonts": {
     "latn": {
@@ -57,5 +57,40 @@
     }
   },
   "follow": "lift",
-  "punch": 0.03
+  "punch": 0.03,
+  "variants": [
+    {
+      "name": "Blue flame",
+      "pal": {
+        "bg": "#02060F",
+        "bg2": "#0A2A4A",
+        "text": "#E6F4FF",
+        "dim": "#8FB0C8",
+        "hero": "grad:#E0FBFF,#1FA2FF",
+        "heroNumber": "grad:#E0FBFF,#1FA2FF"
+      }
+    },
+    {
+      "name": "Toxic",
+      "pal": {
+        "bg": "#020A04",
+        "bg2": "#0A3A12",
+        "text": "#EEFFE6",
+        "dim": "#9AC8A0",
+        "hero": "grad:#F0FFB0,#2ECC71",
+        "heroNumber": "grad:#F0FFB0,#2ECC71"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#0A0212",
+        "bg2": "#3A0A5A",
+        "text": "#F6E6FF",
+        "dim": "#B89AC8",
+        "hero": "grad:#FFD6FB,#9B30FF",
+        "heroNumber": "grad:#FFD6FB,#9B30FF"
+      }
+    }
+  ]
 }

@@ -2,7 +2,7 @@
   "id": "gulab-baarish",
   "name": "Gulab Baarish",
   "category": "love",
-  "note": "Rose petals falling · deep red",
+  "note": "Wine red · falling petals · romantic",
   "sample": "Tumhare liye gulab",
   "fonts": {
     "latn": {
@@ -53,5 +53,41 @@
       "count": 16
     }
   },
-  "follow": "tint"
+  "follow": "tint",
+  "camera": "fade",
+  "variants": [
+    {
+      "name": "Midnight",
+      "pal": {
+        "bg": "#0D0A1F",
+        "bg2": "#2A1E55",
+        "text": "#F3EEFF",
+        "dim": "#B7ACD8",
+        "hero": "#FFC1CF",
+        "heroNumber": "#FFC1CF"
+      }
+    },
+    {
+      "name": "Plum",
+      "pal": {
+        "bg": "#22071F",
+        "bg2": "#5A1450",
+        "text": "#FFEFFA",
+        "dim": "#D9A8CF",
+        "hero": "#FFD0E8",
+        "heroNumber": "#FFD0E8"
+      }
+    },
+    {
+      "name": "Rosewood",
+      "pal": {
+        "bg": "#2B1210",
+        "bg2": "#6B2E22",
+        "text": "#FFF1EA",
+        "dim": "#D9B0A0",
+        "hero": "#FFD3B0",
+        "heroNumber": "#FFD3B0"
+      }
+    }
+  ]
 }

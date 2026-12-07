@@ -2,7 +2,7 @@
   "id": "toota-dil",
   "name": "Toota Dil",
   "category": "sad",
-  "note": "Dark red · hand-written word",
+  "note": "Broken words · glitch · cold red",
   "sample": "Dil toot gaya yaar",
   "fonts": {
     "latn": {
@@ -28,18 +28,17 @@
   },
   "palettes": [
     {
-      "bg": "#1A0B0B",
-      "bg2": "#3A1414",
+      "bg": "#120808",
+      "bg2": "#2A0F0F",
       "text": "#E8D6D6",
-      "dim": "#A88C8C",
-      "hero": "#FF6B6B",
-      "glow": "rgba(255,90,90,0.45)",
-      "light": "#D9B3B3"
+      "dim": "#9A8080",
+      "hero": "#FF4D5E",
+      "heroNumber": "#FF4D5E"
     }
   ],
   "anims": {
     "normal": "fade",
-    "hero": "write",
+    "hero": "glitch",
     "number": "counter"
   },
   "fx": {
@@ -53,5 +52,42 @@
       "count": 14
     }
   },
-  "follow": "dim"
+  "follow": "dim",
+  "camera": "rotate",
+  "shake": 0.006,
+  "variants": [
+    {
+      "name": "Blue",
+      "pal": {
+        "bg": "#0B0F1A",
+        "bg2": "#16213A",
+        "text": "#DCE4F2",
+        "dim": "#7F8CA6",
+        "hero": "#6BA8FF",
+        "heroNumber": "#6BA8FF"
+      }
+    },
+    {
+      "name": "Grey",
+      "pal": {
+        "bg": "#161616",
+        "bg2": "#262626",
+        "text": "#E2E2E2",
+        "dim": "#8A8A8A",
+        "hero": "#FF6B6B",
+        "heroNumber": "#FF6B6B"
+      }
+    },
+    {
+      "name": "Purple",
+      "pal": {
+        "bg": "#140A1C",
+        "bg2": "#2A1438",
+        "text": "#EADCF2",
+        "dim": "#9A86A8",
+        "hero": "#E07BFF",
+        "heroNumber": "#E07BFF"
+      }
+    }
+  ]
 }

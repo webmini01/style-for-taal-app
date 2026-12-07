@@ -1,0 +1,94 @@
+{
+  "id": "shubh-vivah",
+  "name": "Shubh Vivah",
+  "category": "wedding",
+  "note": "Plain ivory · classic serif · premium",
+  "sample": "Shubh Vivah",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Bodoni Moda",
+        "weight": 600,
+        "italic": true
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#F6EFE4",
+      "bg2": "#F6EFE4",
+      "text": "#2B1D14",
+      "dim": "#8C7A66",
+      "hero": "#9A6B1F",
+      "heroNumber": "#9A6B1F"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Sindoor",
+      "pal": {
+        "bg": "#7A0F1C",
+        "bg2": "#7A0F1C",
+        "text": "#FBEBD8",
+        "dim": "#E3B9A0",
+        "hero": "#F2C76E",
+        "heroNumber": "#F2C76E"
+      }
+    },
+    {
+      "name": "Emerald",
+      "pal": {
+        "bg": "#0E3B2E",
+        "bg2": "#0E3B2E",
+        "text": "#F1EAD8",
+        "dim": "#A9C4B4",
+        "hero": "#E3BE6E",
+        "heroNumber": "#E3BE6E"
+      }
+    },
+    {
+      "name": "Blush",
+      "pal": {
+        "bg": "#F3D9D6",
+        "bg2": "#F3D9D6",
+        "text": "#3A1A1F",
+        "dim": "#9A6C72",
+        "hero": "#8E1B3A",
+        "heroNumber": "#8E1B3A"
+      }
+    }
+  ],
+  "heroRule": true
+}
