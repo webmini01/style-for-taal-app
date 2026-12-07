@@ -1,0 +1,99 @@
+{
+  "id": "champa",
+  "name": "Champa",
+  "category": "shayari",
+  "note": "Frangipani in two corners · calm and soft",
+  "sample": "Sukoon",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Eczar",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#123A2E",
+      "bg2": "#1C5242",
+      "text": "#F2F8EE",
+      "dim": "#A9C4B4",
+      "hero": "#FFD86B",
+      "heroNumber": "#FFD86B"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "fade",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "champa",
+      "place": "diagonal",
+      "leaf": "#2F7A3A",
+      "stem": "#7A6A5A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Kagaz",
+      "pal": {
+        "bg": "#FDF7EC",
+        "bg2": "#F4E6CC",
+        "text": "#2D2A22",
+        "dim": "#8C8068",
+        "hero": "#8A6A1E",
+        "heroNumber": "#8A6A1E"
+      }
+    },
+    {
+      "name": "Gulabi Champa",
+      "pal": {
+        "bg": "#3A1B2E",
+        "bg2": "#552840",
+        "text": "#FFEFF5",
+        "dim": "#D2A9BB",
+        "hero": "#FFB3C9",
+        "heroNumber": "#FFB3C9",
+        "flower": "#FFD1E0",
+        "flower2": "#F06292"
+      }
+    },
+    {
+      "name": "Samandar",
+      "pal": {
+        "bg": "#0E3A4A",
+        "bg2": "#145A6E",
+        "text": "#EFFAFC",
+        "dim": "#9CC6CF",
+        "hero": "#FFE08A",
+        "heroNumber": "#FFE08A"
+      }
+    }
+  ]
+}

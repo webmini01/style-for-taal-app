@@ -118,6 +118,15 @@
       "rev": "047fe4faf6"
     },
     {
+      "id": "champa",
+      "name": "Champa",
+      "category": "shayari",
+      "note": "Frangipani in two corners · calm and soft",
+      "file": "styles/champa.json",
+      "thumb": "thumbs/champa.jpg",
+      "rev": "da0690f8ad"
+    },
+    {
       "id": "chand-raat",
       "name": "Chand Raat",
       "category": "festival",
@@ -217,6 +226,15 @@
       "rev": "6a0d82aa11"
     },
     {
+      "id": "gudhal",
+      "name": "Gudhal",
+      "category": "bhakti",
+      "note": "Red hibiscus in two corners · Devi bhakti",
+      "file": "styles/gudhal.json",
+      "thumb": "thumbs/gudhal.jpg",
+      "rev": "812fd582db"
+    },
+    {
       "id": "gulaal",
       "name": "Gulaal",
       "category": "festival",
@@ -314,6 +332,15 @@
       "file": "styles/kandeel.json",
       "thumb": "thumbs/kandeel.jpg",
       "rev": "b0d94ca56f"
+    },
+    {
+      "id": "mogra",
+      "name": "Mogra",
+      "category": "wedding",
+      "note": "Jasmine strings on top · royal and fresh",
+      "file": "styles/mogra.json",
+      "thumb": "thumbs/mogra.jpg",
+      "rev": "69266ea9af"
     },
     {
       "id": "mohabbat",
@@ -467,6 +494,15 @@
       "file": "styles/sunehra-jashn.json",
       "thumb": "thumbs/sunehra-jashn.jpg",
       "rev": "0201482612"
+    },
+    {
+      "id": "surajmukhi",
+      "name": "Surajmukhi",
+      "category": "motivation",
+      "note": "Sunflowers on top · bright and happy",
+      "file": "styles/surajmukhi.json",
+      "thumb": "thumbs/surajmukhi.jpg",
+      "rev": "7b17f52cbe"
     },
     {
       "id": "suryast",

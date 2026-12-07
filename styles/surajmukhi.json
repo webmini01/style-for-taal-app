@@ -1,0 +1,98 @@
+{
+  "id": "surajmukhi",
+  "name": "Surajmukhi",
+  "category": "motivation",
+  "note": "Sunflowers on top · bright and happy",
+  "sample": "Naya Savera",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Palanquin Dark",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#EAF4FF",
+      "bg2": "#CFE4FA",
+      "text": "#1E2E45",
+      "dim": "#6A7D96",
+      "hero": "#B7791F",
+      "heroNumber": "#B7791F"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "pop",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "surajmukhi",
+      "leaf": "#4E8A2E",
+      "stem": "#3F6B2A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Hara",
+      "pal": {
+        "bg": "#1E3A1E",
+        "bg2": "#2C5230",
+        "text": "#F6FBEA",
+        "dim": "#B5CBA8",
+        "hero": "#FFD23F",
+        "heroNumber": "#FFD23F"
+      }
+    },
+    {
+      "name": "Safed",
+      "pal": {
+        "bg": "#FFFDF6",
+        "bg2": "#F6EFDC",
+        "text": "#2D2414",
+        "dim": "#8C7D5E",
+        "hero": "#C2410C",
+        "heroNumber": "#C2410C"
+      }
+    },
+    {
+      "name": "Shaam",
+      "pal": {
+        "bg": "#3A1C3F",
+        "bg2": "#5A2A4A",
+        "text": "#FFF0E0",
+        "dim": "#D9B5B8",
+        "hero": "#FFB347",
+        "heroNumber": "#FFB347",
+        "flower": "#FF9F1C",
+        "flower2": "#3A1A05"
+      }
+    }
+  ]
+}

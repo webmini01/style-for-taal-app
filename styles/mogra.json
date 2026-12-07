@@ -1,0 +1,102 @@
+{
+  "id": "mogra",
+  "name": "Mogra",
+  "category": "wedding",
+  "note": "Jasmine strings on top · royal and fresh",
+  "sample": "Shubh Vivah",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Rozha One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#5A0F24",
+      "bg2": "#7A1A33",
+      "text": "#FFF1E6",
+      "dim": "#E7B9B0",
+      "hero": "#FFD27A",
+      "heroNumber": "#FFD27A"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "mogra",
+      "leaf": "#4E8B3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Sona",
+      "pal": {
+        "bg": "#2A1A08",
+        "bg2": "#45300F",
+        "text": "#FFF4DF",
+        "dim": "#D9C08A",
+        "hero": "#F2C14E",
+        "heroNumber": "#F2C14E",
+        "flower": "#FFFFFF",
+        "flower2": "#E0A100"
+      }
+    },
+    {
+      "name": "Gulabi",
+      "pal": {
+        "bg": "#FBE3E8",
+        "bg2": "#F4CBD4",
+        "text": "#4A1426",
+        "dim": "#9A6A78",
+        "hero": "#B0174A",
+        "heroNumber": "#B0174A",
+        "flower": "#FFFFFF",
+        "flower2": "#C8102E"
+      }
+    },
+    {
+      "name": "Neela",
+      "pal": {
+        "bg": "#0F2340",
+        "bg2": "#1A3560",
+        "text": "#F1F5FF",
+        "dim": "#A9B8D6",
+        "hero": "#F4D58D",
+        "heroNumber": "#F4D58D",
+        "flower": "#FFFFFF",
+        "flower2": "#E2304A"
+      }
+    }
+  ],
+  "heroRule": true
+}

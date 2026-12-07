@@ -1,0 +1,101 @@
+{
+  "id": "gudhal",
+  "name": "Gudhal",
+  "category": "bhakti",
+  "note": "Red hibiscus in two corners · Devi bhakti",
+  "sample": "Jai Mata Di",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 600
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF6EC",
+      "bg2": "#FBE4D2",
+      "text": "#3A120E",
+      "dim": "#8A5A4A",
+      "hero": "#C0172B",
+      "heroNumber": "#C0172B"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "gudhal",
+      "place": "diagonal",
+      "leaf": "#2E6B2E",
+      "stem": "#4A3A1E"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#1B1B1F",
+        "bg2": "#2A2A30",
+        "text": "#FFFFFF",
+        "dim": "#B9B3B0",
+        "hero": "#FF5A6A",
+        "heroNumber": "#FF5A6A"
+      }
+    },
+    {
+      "name": "Kesariya",
+      "pal": {
+        "bg": "#FFE3B3",
+        "bg2": "#FFC97A",
+        "text": "#4A1A05",
+        "dim": "#8A4A20",
+        "hero": "#B3261E",
+        "heroNumber": "#B3261E",
+        "flower": "#D9142B",
+        "flower2": "#6E000E"
+      }
+    },
+    {
+      "name": "Peela Gudhal",
+      "pal": {
+        "bg": "#2B1A3D",
+        "bg2": "#3F2858",
+        "text": "#FFF3DF",
+        "dim": "#C9B4D6",
+        "hero": "#FFC94A",
+        "heroNumber": "#FFC94A",
+        "flower": "#FFB300",
+        "flower2": "#B35C00"
+      }
+    }
+  ]
+}
