@@ -42,8 +42,8 @@
     "shadow": "#000000"
   },
   "anims": {
-    "normal": "slam",
-    "hero": "stamp",
+    "normal": "rise",
+    "hero": "pop",
     "number": "counter"
   },
   "fx": {
@@ -54,8 +54,8 @@
     "glow": 0
   },
   "follow": "underline",
-  "camera": "slide",
-  "transition": 0.6,
+  "camera": "fade",
+  "transition": 0.7,
   "maxWordsPerScene": 4,
   "variants": [
     {

@@ -50,7 +50,7 @@
     "glow": 0.25
   },
   "follow": "tint",
-  "camera": "slide",
+  "camera": "fade",
   "variants": [
     {
       "name": "Dusk",

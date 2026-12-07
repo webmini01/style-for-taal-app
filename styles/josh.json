@@ -56,7 +56,7 @@
     "shadow": "#08323A"
   },
   "follow": "lift",
-  "camera": "slide",
+  "camera": "fade",
   "variants": [
     {
       "name": "Orange",

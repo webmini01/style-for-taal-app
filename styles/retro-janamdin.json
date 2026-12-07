@@ -53,7 +53,7 @@
     }
   },
   "follow": "lift",
-  "camera": "slide",
+  "camera": "fade",
   "maxWordsPerScene": 4,
   "variants": [
     {

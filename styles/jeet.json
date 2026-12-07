@@ -61,7 +61,7 @@
   "punch": 0.03,
   "shake": 0.004,
   "heroStyle": "box",
-  "camera": "slide",
+  "camera": "fade",
   "variants": [
     {
       "name": "White",

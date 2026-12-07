@@ -56,7 +56,7 @@
   "follow": "pulse",
   "heroStyle": "marker",
   "align": "left",
-  "camera": "slide",
+  "camera": "fade",
   "variants": [
     {
       "name": "Peach",

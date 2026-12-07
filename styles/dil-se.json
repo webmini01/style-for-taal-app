@@ -54,7 +54,7 @@
   "follow": "pulse",
   "align": "left",
   "heroRule": true,
-  "camera": "slide",
+  "camera": "fade",
   "variants": [
     {
       "name": "Ink",

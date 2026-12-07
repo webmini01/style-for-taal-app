@@ -169,7 +169,7 @@
       "note": "Love letter · left aligned · marker",
       "file": "styles/dil-se.json",
       "thumb": "thumbs/dil-se.jpg",
-      "rev": "767e2cf463"
+      "rev": "085d197496"
     },
     {
       "id": "dukaan-desi",
@@ -205,7 +205,7 @@
       "note": "Old film poster · thick outline · bold",
       "file": "styles/filmi-poster.json",
       "thumb": "thumbs/filmi-poster.jpg",
-      "rev": "c87a90f8b3"
+      "rev": "21719d2ae4"
     },
     {
       "id": "gehra",
@@ -304,7 +304,7 @@
       "note": "Black and red box · bars · hard cuts",
       "file": "styles/jeet.json",
       "thumb": "thumbs/jeet.jpg",
-      "rev": "50e7a6f272"
+      "rev": "bdfc37db36"
     },
     {
       "id": "josh",
@@ -313,7 +313,7 @@
       "note": "Bright teal · sticker letters · energetic",
       "file": "styles/josh.json",
       "thumb": "thumbs/josh.jpg",
-      "rev": "70f72fda7d"
+      "rev": "d15936a6da"
     },
     {
       "id": "kalam-raat",
@@ -331,7 +331,7 @@
       "note": "Plain night blue · handwritten · light",
       "file": "styles/kandeel.json",
       "thumb": "thumbs/kandeel.jpg",
-      "rev": "b0d94ca56f"
+      "rev": "8a284eef5b"
     },
     {
       "id": "mogra",
@@ -394,7 +394,7 @@
       "note": "Lilac pastel · yellow marker · left aligned",
       "file": "styles/pastel-party.json",
       "thumb": "thumbs/pastel-party.jpg",
-      "rev": "6d67107bba"
+      "rev": "1558ca39fe"
     },
     {
       "id": "pavitra",
@@ -421,7 +421,7 @@
       "note": "Butter yellow · retro letters · a little confetti",
       "file": "styles/retro-janamdin.json",
       "thumb": "thumbs/retro-janamdin.jpg",
-      "rev": "a82df5364e"
+      "rev": "977fdacfba"
     },
     {
       "id": "saada",
