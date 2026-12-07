@@ -1,0 +1,104 @@
+{
+  "id": "hari-bel",
+  "name": "Hari Bel",
+  "category": "simple",
+  "note": "Thin leafy vine on top · light and clean",
+  "sample": "Naya Din",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Mukta",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Eczar",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#F4F2E6",
+      "bg2": "#E2EAD3",
+      "text": "#24361F",
+      "dim": "#7C8C70",
+      "hero": "#3F7D3A",
+      "heroNumber": "#3F7D3A",
+      "flower": "#E9C46A",
+      "flower2": "#F4A261"
+    }
+  ],
+  "anims": {
+    "normal": "rise",
+    "hero": "fade",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "vine",
+      "leaf": "#4C8C4A",
+      "stem": "#2F5E2E"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#102419",
+        "bg2": "#18352A",
+        "text": "#EAF3E2",
+        "dim": "#93AE95",
+        "hero": "#B8E07A",
+        "heroNumber": "#B8E07A",
+        "flower": "#FFFFFF",
+        "flower2": "#FFE08A"
+      }
+    },
+    {
+      "name": "Aasmani",
+      "pal": {
+        "bg": "#EAF4FB",
+        "bg2": "#D2E6F5",
+        "text": "#16324A",
+        "dim": "#6E8AA0",
+        "hero": "#2563A8",
+        "heroNumber": "#2563A8",
+        "flower": "#FFFFFF",
+        "flower2": "#B8A4E3"
+      }
+    },
+    {
+      "name": "Gulabi",
+      "pal": {
+        "bg": "#FCEEF0",
+        "bg2": "#F4D6DD",
+        "text": "#3A1F28",
+        "dim": "#9A7480",
+        "hero": "#B0305A",
+        "heroNumber": "#B0305A",
+        "flower": "#F28AA8",
+        "flower2": "#FFD1DC"
+      }
+    }
+  ]
+}

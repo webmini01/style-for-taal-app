@@ -1,0 +1,104 @@
+{
+  "id": "gulab-daali",
+  "name": "Gulab Daali",
+  "category": "love",
+  "note": "Rose branch in the corner · soft and romantic",
+  "sample": "Tum Ho To",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Kalam",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#FFF3EE",
+      "bg2": "#F8DCD6",
+      "text": "#4A1520",
+      "dim": "#A87A80",
+      "hero": "#C2183A",
+      "heroNumber": "#C2183A",
+      "flower": "#D7263D",
+      "flower2": "#8E0F22"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "write",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "rose",
+      "leaf": "#3F7D3A",
+      "stem": "#4A3A1E"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Raat",
+      "pal": {
+        "bg": "#2A0A14",
+        "bg2": "#45101F",
+        "text": "#FCE7EC",
+        "dim": "#C99AA6",
+        "hero": "#FF5C7A",
+        "heroNumber": "#FF5C7A",
+        "flower": "#E11D48",
+        "flower2": "#7F0A22"
+      }
+    },
+    {
+      "name": "Peela Gulab",
+      "pal": {
+        "bg": "#FFFBEA",
+        "bg2": "#FBEFC4",
+        "text": "#3D2A06",
+        "dim": "#9A8456",
+        "hero": "#B7791F",
+        "heroNumber": "#B7791F",
+        "flower": "#F5B700",
+        "flower2": "#B86F00"
+      }
+    },
+    {
+      "name": "Safed Gulab",
+      "pal": {
+        "bg": "#3B4A3A",
+        "bg2": "#2C3A2C",
+        "text": "#FFFFFF",
+        "dim": "#C7D2C2",
+        "hero": "#F6E7C1",
+        "heroNumber": "#F6E7C1",
+        "flower": "#FAF7F2",
+        "flower2": "#D9CFC0"
+      }
+    }
+  ]
+}

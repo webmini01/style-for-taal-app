@@ -1,0 +1,104 @@
+{
+  "id": "basant",
+  "name": "Basant",
+  "category": "shayari",
+  "note": "Blossom branch, petals falling · dreamy",
+  "sample": "Basant Aaya",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Baloo 2",
+        "weight": 500
+      },
+      "hero": {
+        "family": "Amita",
+        "weight": 700
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#241733",
+      "bg2": "#3A2550",
+      "text": "#FFE9F0",
+      "dim": "#BFA3C9",
+      "hero": "#FFB3C9",
+      "heroNumber": "#FFB3C9",
+      "flower": "#F7B6C8",
+      "flower2": "#E0567A"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "blossom",
+      "leaf": "#6E9E5A",
+      "stem": "#4A2E22"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Subah",
+      "pal": {
+        "bg": "#FFF0F4",
+        "bg2": "#FCDDE6",
+        "text": "#4A1F33",
+        "dim": "#A9788C",
+        "hero": "#D6336C",
+        "heroNumber": "#D6336C",
+        "flower": "#F06292",
+        "flower2": "#AD1457"
+      }
+    },
+    {
+      "name": "Neeli Raat",
+      "pal": {
+        "bg": "#0E1A33",
+        "bg2": "#1A2C52",
+        "text": "#EAF0FF",
+        "dim": "#97A6C9",
+        "hero": "#9EC5FF",
+        "heroNumber": "#9EC5FF",
+        "flower": "#F7D6E6",
+        "flower2": "#E0567A"
+      }
+    },
+    {
+      "name": "Safed",
+      "pal": {
+        "bg": "#FAF8F3",
+        "bg2": "#EFE9DD",
+        "text": "#2E2A26",
+        "dim": "#8F877C",
+        "hero": "#8A5A44",
+        "heroNumber": "#8A5A44",
+        "flower": "#F4A7BE",
+        "flower2": "#C2185B"
+      }
+    }
+  ]
+}

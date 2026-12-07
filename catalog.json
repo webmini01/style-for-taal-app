@@ -91,6 +91,15 @@
       "rev": "f8efcbe4c7"
     },
     {
+      "id": "basant",
+      "name": "Basant",
+      "category": "shayari",
+      "note": "Blossom branch, petals falling · dreamy",
+      "file": "styles/basant.json",
+      "thumb": "thumbs/basant.jpg",
+      "rev": "93ae82da09"
+    },
+    {
       "id": "brand-poster",
       "name": "Brand Poster",
       "category": "business",
@@ -199,6 +208,15 @@
       "rev": "060aa8e196"
     },
     {
+      "id": "genda-toran",
+      "name": "Genda Toran",
+      "category": "wedding",
+      "note": "Marigold toran on top · festive serif",
+      "file": "styles/genda-toran.json",
+      "thumb": "thumbs/genda-toran.jpg",
+      "rev": "6a0d82aa11"
+    },
+    {
       "id": "gulaal",
       "name": "Gulaal",
       "category": "festival",
@@ -217,6 +235,15 @@
       "rev": "ac4fce6362"
     },
     {
+      "id": "gulab-daali",
+      "name": "Gulab Daali",
+      "category": "love",
+      "note": "Rose branch in the corner · soft and romantic",
+      "file": "styles/gulab-daali.json",
+      "thumb": "thumbs/gulab-daali.jpg",
+      "rev": "9059d07cb0"
+    },
+    {
       "id": "halka-rang",
       "name": "Halka Rang",
       "category": "simple",
@@ -224,6 +251,15 @@
       "file": "styles/halka-rang.json",
       "thumb": "thumbs/halka-rang.jpg",
       "rev": "ae969a2691"
+    },
+    {
+      "id": "hari-bel",
+      "name": "Hari Bel",
+      "category": "simple",
+      "note": "Thin leafy vine on top · light and clean",
+      "file": "styles/hari-bel.json",
+      "thumb": "thumbs/hari-bel.jpg",
+      "rev": "fd22bae217"
     },
     {
       "id": "holi-rang",

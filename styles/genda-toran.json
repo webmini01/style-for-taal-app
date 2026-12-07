@@ -1,0 +1,104 @@
+{
+  "id": "genda-toran",
+  "name": "Genda Toran",
+  "category": "wedding",
+  "note": "Marigold toran on top · festive serif",
+  "sample": "Shubh Aagman",
+  "fonts": {
+    "latn": {
+      "normal": {
+        "family": "Instrument Serif",
+        "weight": 400,
+        "tracking": 0.02
+      },
+      "hero": {
+        "family": "Playfair Display",
+        "weight": 700
+      }
+    },
+    "deva": {
+      "normal": {
+        "family": "Tiro Devanagari Hindi",
+        "weight": 400
+      },
+      "hero": {
+        "family": "Yatra One",
+        "weight": 400
+      }
+    }
+  },
+  "palettes": [
+    {
+      "bg": "#6E0E1C",
+      "bg2": "#8E1A2A",
+      "text": "#FFF1DC",
+      "dim": "#E9B9A0",
+      "hero": "#FFC94A",
+      "heroNumber": "#FFC94A",
+      "flower": "#FF8A00",
+      "flower2": "#FFC21A"
+    }
+  ],
+  "anims": {
+    "normal": "fade",
+    "hero": "bloom",
+    "number": "counter"
+  },
+  "fx": {
+    "grain": 0,
+    "vignette": 0,
+    "letterbox": 0,
+    "leak": 0,
+    "glow": 0,
+    "corner": {
+      "kind": "toran",
+      "leaf": "#3E8E3A"
+    }
+  },
+  "follow": "underline",
+  "camera": "fade",
+  "transition": 0.7,
+  "maxWordsPerScene": 4,
+  "variants": [
+    {
+      "name": "Kesar",
+      "pal": {
+        "bg": "#FFF6E6",
+        "bg2": "#FBE3C4",
+        "text": "#4A1A0A",
+        "dim": "#9A6A4A",
+        "hero": "#C2410C",
+        "heroNumber": "#C2410C",
+        "flower": "#F97316",
+        "flower2": "#FBBF24"
+      }
+    },
+    {
+      "name": "Haldi",
+      "pal": {
+        "bg": "#FFE27A",
+        "bg2": "#FFD23F",
+        "text": "#4A2600",
+        "dim": "#8A5A12",
+        "hero": "#B3261E",
+        "heroNumber": "#B3261E",
+        "flower": "#E8471C",
+        "flower2": "#FF9F1C"
+      }
+    },
+    {
+      "name": "Mehndi",
+      "pal": {
+        "bg": "#173B24",
+        "bg2": "#24563A",
+        "text": "#F5EBD3",
+        "dim": "#B9CBB0",
+        "hero": "#FFC94A",
+        "heroNumber": "#FFC94A",
+        "flower": "#FF9500",
+        "flower2": "#FFD60A"
+      }
+    }
+  ],
+  "heroRule": true
+}
